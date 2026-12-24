@@ -3,84 +3,152 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نشمي Nashmi</title>
-<meta name="description" content="نشمي: ذكاء اصطناعي يعمل على جهازك أنت. Nashmi: an AI that works on your own PC.">
-<meta property="og:title" content="نشمي Nashmi">
-<meta property="og:description" content="ذكاء اصطناعي يعمل على جهازك أنت">
-<meta property="og:image" content="https://tradedxo.github.io/nashmi/img/icon.png">
-<link rel="icon" href="img/icon.png">
+<title>نشمي بدوّر على شغل</title>
+<meta name="description" content="نشمي: برنامج ذكاء اصطناعي بيشتغل على جهازك إنت. أول أسبوع ببلاش.">
+<meta property="og:title" content="نشمي بدوّر على شغل">
+<meta property="og:description" content="برنامج ذكاء اصطناعي بيشتغل على جهازك إنت. أول أسبوع ببلاش.">
+<meta property="og:image" content="https://tradedxo.github.io/nashmi/a/share.jpg">
+<link rel="icon" href="a/icon.png">
 <style>
-@font-face{font-family:T;font-weight:100 900;src:url(img/title-ar.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
-@font-face{font-family:T;font-weight:100 900;src:url(img/title-la.woff2);unicode-range:U+0000-024F,U+2010-206F,U+20A0-20CF;font-display:swap}
-@font-face{font-family:B;font-weight:100 900;src:url(img/text-ar.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
-@font-face{font-family:B;font-weight:100 900;src:url(img/text-la.woff2);unicode-range:U+0000-024F,U+2010-206F,U+20A0-20CF;font-display:swap}
-:root{--night:#0f1420;--sky:#1b2546;--ink:#edf0f6;--soft:#a9b4ca;--sun:#ffcf70;--d1:#28365f;--d2:#1f2947;--d3:#161c30;--paper:#151b28;--line:#2f3a52}
-*{box-sizing:border-box;margin:0}html{background:var(--d3)}body{font:400 18px/1.7 B,'Segoe UI',Tahoma,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
-[lang=en] [data-ar],[lang=ar] [data-en]{display:none!important}
-a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus-visible{outline:2px solid var(--sun);outline-offset:4px;border-radius:6px}
-.sky{position:relative;background:linear-gradient(var(--night),var(--sky) 72%);overflow:hidden;padding-bottom:clamp(130px,17vw,240px)}
-.sky>svg.dunes{position:absolute;inset:auto 0 -1px;width:100%;height:clamp(120px,17vw,240px)}
-.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff}
-.in{width:min(1120px,100% - 44px);margin-inline:auto;position:relative}
-header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
-.brand{display:flex;align-items:center;gap:12px;font:700 24px/1 T;text-decoration:none}.brand svg{width:34px;height:34px;overflow:visible}
-.lang{border:1px solid #ffffff30;border-radius:99px;padding:4px 16px;font-size:16px}.lang:hover{background:#ffffff12}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,5vw,64px) 0 0}
-h1{font:800 clamp(38px,5.1vw,66px)/1.2 T,Tahoma,sans-serif;text-wrap:balance}[lang=en] h1{letter-spacing:-.035em;line-height:1.06}
-.hero p{color:var(--soft);font-size:clamp(17px,1.6vw,20px);margin:20px 0 30px;max-width:32em}
-.get{display:inline-flex;align-items:center;gap:12px;background:var(--sun);color:#1b1405;font-weight:700;font-size:20px;border-radius:16px;padding:14px 26px;text-decoration:none;transition:transform .15s}.get:hover{transform:translateY(-2px)}.get svg{width:22px;height:22px;fill:currentColor}
-.hero .need{font-size:15.5px;margin:14px 0 0}
-.shot{border-radius:16px;border:1px solid #ffffff22;box-shadow:0 30px 70px -20px #000a;width:100%;height:auto;display:block}
-main{background:var(--d3);padding:clamp(20px,4vw,48px) 0 90px}
-h2{font:700 clamp(26px,3vw,36px)/1.3 T;margin-bottom:26px}
-.can{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 40px;margin-bottom:76px}.can div{border-top:1px solid var(--line);padding-top:16px}.can b{font:600 20px/1.5 T;display:block;margin-bottom:4px}.can div>span{color:var(--soft);font-size:16.5px;display:block}
-.pics{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:76px}.pics img{width:100%;height:auto;border-radius:16px;display:block}.pics figure:last-child img{border:1px solid var(--line)}
-figcaption{color:var(--soft);font-size:15.5px;margin-top:10px}
-ol{padding-inline-start:1.5em;display:grid;gap:14px;max-width:44em}li::marker{color:var(--sun);font-weight:700}
-footer{color:var(--soft);font-size:15px;border-top:1px solid var(--line);padding:22px 0 40px;background:var(--d3)}
-@media(max-width:820px){.hero,.can,.pics{grid-template-columns:1fr}.can{gap:20px}}
-@media(prefers-reduced-motion:no-preference){.sun{animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{transform:translateY(16px);opacity:0}}}
+@font-face{font-family:Sign;src:url(a/sign-ar.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Sign;src:url(a/sign-la.woff2);unicode-range:U+0000-024F,U+2010-206F;font-display:swap}
+@font-face{font-family:Pen;src:url(a/pen-ar.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Pen;src:url(a/pen-la.woff2);unicode-range:U+0000-024F,U+2010-206F;font-display:swap}
+@font-face{font-family:Print;src:url(a/print-ar.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Print;font-weight:700;src:url(a/print-ar-b.woff2);unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF;font-display:swap}
+@font-face{font-family:Print;src:url(a/print-la.woff2);unicode-range:U+0000-024F,U+2010-206F;font-display:swap}
+@font-face{font-family:Print;font-weight:700;src:url(a/print-la-b.woff2);unicode-range:U+0000-024F,U+2010-206F;font-display:swap}
+@font-face{font-family:Number;src:url(a/number.woff2);font-display:swap}
+:root{--yellow:#ffc62b;--ink:#131a2b;--green:#1d6b4f;--rule:#8fbfa9;--pen:#1c3faa;--red:#c3202f;--stamp:#5a2d91}
+*{box-sizing:border-box;margin:0}html{background:var(--yellow);-webkit-text-size-adjust:100%}
+body{font:400 21px/1.75 Print,serif;color:var(--ink);background:var(--yellow);overflow-x:hidden}
+[lang=en] [data-ar],html[lang=ar] [data-en]{display:none!important}
+a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.w{width:min(1240px,100% - 48px);margin-inline:auto}
+header{display:flex;justify-content:flex-end;padding:20px 0 0;position:relative;z-index:1}
+header button{font:400 19px/1.4 Print;color:inherit;background:none;border:0;border-bottom:2px solid;padding:0;cursor:pointer}
+h1{font:400 min(12.7vw,203px)/1.2 Sign;white-space:nowrap;margin:-.02em .03em 0 0;padding-top:.17em}
+html[lang=en] h1{font-size:min(10.9vw,172px);line-height:1.05;margin:-.04em 0 .16em -.02em;padding:0}
+.say{display:flex;gap:28px 56px;align-items:center;justify-content:space-between;padding-bottom:46px}
+.say p{font-size:26px;line-height:1.65;max-width:26em}
+.go{flex:none;text-align:center}
+.btn{display:block;background:var(--ink);color:#fff;font:400 38px/1.3 Sign;text-decoration:none;padding:15px 34px 17px;box-shadow:7px 7px 0 var(--red)}
+.btn:hover{transform:translate(3px,3px);box-shadow:4px 4px 0 var(--red)}.btn:active{transform:translate(7px,7px);box-shadow:none}
+html[lang=en] .btn{font-size:33px}
+.go small{display:block;font-size:17px;margin-top:16px}
+
+/* the application form, printed in green, filled in with a blue pen */
+.form{position:relative;background:#fff;padding:34px 40px 30px;-webkit-mask:radial-gradient(circle 6px at 50% 0,#0000 97%,#000) 50% 0/25px 100% repeat-x;mask:radial-gradient(circle 6px at 50% 0,#0000 97%,#000) 50% 0/25px 100% repeat-x}
+.frame{border:2px solid var(--green);outline:1px solid var(--green);outline-offset:4px;padding:26px 34px 30px;color:var(--green)}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:14px}
+.head h2{font:700 43px/1.35 Print}.head h2 small{display:block;font:400 17px/1.5 Print}
+.no{font:400 27px/1 Number,monospace;color:var(--red);direction:ltr;padding-top:16px;letter-spacing:.06em}
+.photo{width:138px;height:176px;border:1px solid var(--rule);display:grid;place-items:center;position:relative;flex:none}
+.photo svg{width:128px;height:164px;transform:rotate(-2.4deg) translate(-3px,3px);background:#9cc4e4;border:6px solid #fff;box-shadow:0 0 0 1px #0002,0 2px 4px #0003}
+.photo::after{content:'';position:absolute;top:9px;left:50%;width:25px;height:4px;border-radius:2px;background:linear-gradient(#e8eaee,#8a8f99);transform:rotate(-7deg)}
+.f{display:flex;align-items:baseline;gap:14px;border-bottom:2px dotted var(--rule);min-height:58px;padding-top:6px}
+.f>span{flex:none;font-size:20px}.f>b,.note{font:400 33px/1.3 Pen;color:var(--pen);transform:translateY(var(--y,0)) rotate(var(--r,0deg));transform-origin:100% 100%;display:block}
+html[lang=en] .f>b,html[lang=en] .note{font-size:35px;line-height:1.05;transform-origin:0 100%}
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:46px}
+fieldset{border:0;padding:0;margin:24px 0 8px}legend{font-weight:700;font-size:21px;padding:0;margin-bottom:8px}
+.tick{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 46px;font-size:20px}
+.tick li{display:flex;align-items:center;gap:14px;min-height:42px}.tick i{flex:none;width:23px;height:23px;border:1.6px solid var(--green);position:relative}
+.tick svg{position:absolute;overflow:visible;inset:0;width:100%;height:100%;fill:none;stroke:var(--pen);stroke-width:3.1;stroke-linecap:round;stroke-linejoin:round}
+.tick .note{font-size:28px}html[lang=en] .tick .note{font-size:32px}
+.end{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:22px;min-height:120px;position:relative}
+.sign{min-width:230px}.sign .note{font-size:56px;line-height:1;transform:rotate(-5deg) translate(-14px,4px)}html[lang=en] .sign .note{font-size:66px}.sign>span{display:block;border-top:2px dotted var(--rule);font-size:18px}
+.date .note{font-size:31px}
+.stamp{color:var(--stamp);border:5px solid;outline:2px solid;outline-offset:4px;border-radius:7px;padding:4px 26px 12px;text-align:center;transform:rotate(-8deg);filter:url(#worn);opacity:.86;align-self:center}
+.stamp b{display:block;font:400 62px/1.15 Sign}.stamp>span{display:block;font:700 21px/1.3 Print}
+.foot{font-size:14.5px;display:flex;justify-content:space-between;margin-top:16px;color:var(--green)}
+
+h3{font:400 min(9vw,96px)/1.3 Sign;margin:74px 0 18px}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 30px;align-items:start}
+.work figure:nth-child(1){transform:rotate(-1.6deg)}.work figure:nth-child(2){transform:rotate(1.1deg) translateY(26px)}.work figure:nth-child(3){transform:rotate(-.6deg) translateY(4px)}
+.work img{display:block;width:100%;height:auto;border:11px solid #fff;box-shadow:0 1px 0 #0003}
+.work figcaption{font:400 29px/1.4 Pen;padding:14px 8px 0}html[lang=en] .work figcaption{font-size:32px;line-height:1.05}
+.shot{margin-top:84px}.shot img{display:block;width:100%;height:auto;border:2px solid var(--ink)}
+.shot p{font-size:23px;margin-bottom:16px;max-width:36em}
+.how{list-style:none;padding:0;display:grid;grid-template-columns:.8fr 1.45fr 1.15fr;gap:22px 50px}
+.how li{border-top:4px solid var(--ink);padding-top:10px}.how b{font:400 74px/1.1 Sign;display:block}
+.last{margin:80px 0 0;padding:44px 0 56px;background:var(--ink);color:#fff}.last .w{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.last p{font:400 min(8vw,60px)/1.3 Sign;text-wrap:balance}.last .btn{background:var(--yellow);color:var(--ink)}.last small{color:#fffc}
+.phone{display:none}
+@media(max-width:860px){
+ body{font-size:19px}.w{width:calc(100% - 32px)}h1{font-size:23.5vw;white-space:normal;line-height:1.16;padding-top:.16em}h3{font-size:16vw;margin:60px 0 14px}.last p{font-size:12.5vw}html[lang=en] h1{font-size:20vw}
+ .say{display:block;padding-bottom:34px}.say p{font-size:22px;margin-bottom:24px}.btn{font-size:33px;padding:13px 20px 15px}
+ .form{padding:20px 12px 16px;margin-inline:-8px}.frame{padding:16px 14px 18px}.head h2{font-size:27px;white-space:nowrap}.head h2 small{font-size:15px}.head{gap:8px}.photo{width:92px;height:118px}.photo svg{width:86px;height:110px;border-width:4px}.no{font-size:16px;padding-top:11px;letter-spacing:0;white-space:nowrap}
+ .two,.tick,.work,.how{grid-template-columns:1fr}.f{display:block;min-height:0;padding:9px 0 3px}.f>span{font-size:17px}.f>b{font-size:30px;margin-top:7px}
+ .end{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stamp{grid-column:1/-1;justify-self:center;order:3}.sign{min-width:0}.date{text-align:start}
+ .work{gap:34px}.work figure{transform:none!important}.shot{margin-top:50px}.last .w{display:block}.last .go{margin-top:20px}
+}
+@media(max-width:860px) and (pointer:coarse){.pc{display:none}.phone{display:block}}
 </style>
 </head>
 <body>
-<div class="sky">
-  <i class="star" style="top:15%;left:12%;opacity:.8"></i><i class="star" style="top:9%;left:34%;opacity:.5"></i><i class="star" style="top:22%;left:51%;opacity:.7"></i><i class="star" style="top:7%;left:72%;opacity:.6"></i><i class="star" style="top:31%;left:88%;opacity:.5"></i><i class="star" style="top:44%;left:6%;opacity:.5"></i>
-  <svg class="dunes" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path fill="#28365f" d="M0 92C200 40 380 52 580 92s420 44 860-46v194H0z"/><path fill="#1f2947" d="M0 150c260-52 480-26 720 12s480 30 720-28v106H0z"/><path fill="#161c30" d="M0 206c380-46 860-40 1440 14v20H0z"/></svg>
-  <div class="in">
-    <header>
-      <a class="brand" href="#"><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="sun" cx="21.6" cy="9.2" r="5.1" fill="#ffcf70"/><path d="M39 8.4v13.8a15.5 15.5 0 0 1-31 0v-2.4" fill="none" stroke="#fff" stroke-width="6.2" stroke-linecap="round"/></svg><span data-ar>نشمي</span><span data-en>Nashmi</span></a>
-      <button class="lang" type="button" id="lang"><span data-ar lang="en">English</span><span data-en lang="ar">العربية</span></button>
-    </header>
-    <div class="hero">
-      <div>
-        <h1><span data-ar>ذكاء اصطناعي يعمل على جهازك أنت</span><span data-en>An AI that works on your own PC</span></h1>
-        <p><span data-ar>قل لنشمي ماذا تريد: يكتب، ويرد على الزبائن، ويصنع إعلانات بشعارك، ويرتب ملفاتك ويفتح برامجك. محادثاتك وملفاتك تبقى عندك.</span><span data-en>Tell Nashmi what you need. It writes, answers customers, makes posters with your logo, sorts your files and works in your programs. Your chats and files stay with you.</span></p>
-        <a class="get" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224 144v64a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8v-64a8 8 0 0 1 16 0v56h160v-56a8 8 0 0 1 16 0Zm-101.7 5.7a8 8 0 0 0 11.4 0l40-40a8 8 0 0 0-11.4-11.4L136 124.7V32a8 8 0 0 0-16 0v92.7L93.7 98.3a8 8 0 0 0-11.4 11.4Z"/></svg><span data-ar>تنزيل لويندوز</span><span data-en>Download for Windows</span></a>
-        <p class="need"><span data-ar>ويندوز 10 أو 11. الأفضل جهاز بذاكرة 16 غيغابايت. تجربة مجانية 7 أيام.</span><span data-en>Windows 10 or 11, best with 16 GB of memory. Free for 7 days.</span></p>
-      </div>
-      <div><img data-ar class="shot" src="img/home-ar.jpg" width="1280" height="800" alt="نافذة نشمي"><img data-en class="shot" src="img/home-en.jpg" width="1280" height="800" alt="The Nashmi window"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="worn" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".09 .13" numOctaves="2" seed="11" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4.2 3.25" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="c"/><feDisplacementMap in="c" in2="n" scale="1.6"/></filter></svg>
+<div class="w">
+  <header><button type="button" id="lang"><span data-ar lang="en">English</span><span data-en lang="ar">عربي</span></button></header>
+  <h1><span data-ar>نشمي بدوّر على شغل</span><span data-en>Nashmi needs a job</span></h1>
+  <div class="say">
+    <p><span data-ar>برنامج ذكاء اصطناعي بيشتغل على جهازك إنت. بيرد على زباينك، بيعمل إعلاناتك، وبيرتّب ملفاتك.</span><span data-en>An AI that works on your own PC. It answers your customers, makes your posters and keeps your files in order.</span></p>
+    <div class="go pc"><a class="btn" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>وظّفه أسبوع ببلاش</span><span data-en>Hire him, first week free</span></a><small><span data-ar>لويندوز 10 و 11. حجم الملف 135 ميغا.</span><span data-en>For Windows 10 and 11. 135 MB.</span></small></div>
+    <div class="go phone"><a class="btn share" href="#"><span data-ar>ابعته لحالك واتساب</span><span data-en>Send it to yourself</span></a><small><span data-ar>نشمي بيشتغل على كمبيوتر ويندوز، مش على الموبايل. ابعت الرابط وافتحه من هناك.</span><span data-en>Nashmi works on a Windows PC, not on a phone. Send yourself the link and open it there.</span></small></div>
+  </div>
+  <section class="form"><div class="frame">
+    <div class="head"><h2><span data-ar>طلب توظيف<small>يُعبّأ بخط اليد</small></span><span data-en>Job application<small>Please fill in by hand</small></span></h2><div class="no">№ 000221</div>
+      <div class="photo"><svg viewBox="0 0 116 152" aria-hidden="true"><circle cx="54" cy="46" r="17" fill="#ffc62b"/><path d="M95 52v30a39 39 0 0 1-78 0V74" fill="none" stroke="#131a2b" stroke-width="17" stroke-linecap="round"/></svg></div></div>
+    <div class="two">
+      <div class="f"><span><span data-ar>الاسم:</span><span data-en>Name:</span></span><b style="--r:-.7deg;--y:2px"><span data-ar>نشمي</span><span data-en>Nashmi. Jordanian for “count on me”</span></b></div>
+      <div class="f"><span><span data-ar>الوظيفة:</span><span data-en>Position:</span></span><b style="--r:.4deg"><span data-ar>مساعد. بكتب، برد، وبرتّب</span><span data-en>Assistant. I write, answer, tidy up</span></b></div>
+      <div class="f"><span><span data-ar>الدوام:</span><span data-en>Working hours:</span></span><b style="--r:-.3deg;--y:1px"><span data-ar>٢٤ ساعة، والجمعة كمان</span><span data-en>24 hours, Fridays too</span></b></div>
+      <div class="f"><span><span data-ar>اللغات:</span><span data-en>Languages:</span></span><b style="--r:-.6deg;--y:3px"><span data-ar>أردني، فصحى، وإنجليزي</span><span data-en>Jordanian Arabic and English</span></b></div>
     </div>
+    <div class="f"><span><span data-ar>مكان العمل:</span><span data-en>Place of work:</span></span><b style="--r:-.25deg;--y:1px"><span data-ar>جهازك إنت. ملفاتك ومحادثاتك بتضل عليه</span><span data-en>Your own PC. Your files and chats stay on it</span></b></div>
+    <div class="two">
+      <div class="f"><span><span data-ar>الراتب المطلوب:</span><span data-en>Expected salary:</span></span><b style="--r:.3deg;--y:2px"><span data-ar>أول أسبوع ببلاش، وبعدها بنتفاهم</span><span data-en>First week free, then we talk</span></b></div>
+      <div class="f"><span><span data-ar>خبرة سابقة:</span><span data-en>Previous jobs:</span></span><b style="--r:-.5deg"><span data-ar>ما في، إنت أول واحد</span><span data-en>None, you would be the first</span></b></div>
+    </div>
+    <fieldset><legend><span data-ar>المهارات (ضع إشارة):</span><span data-en>Skills (please tick):</span></legend><ul class="tick">
+      <li><i><svg viewBox="0 0 24 24"><path d="M3 12.5 9 20 24-4"/></svg></i><span><span data-ar>الرد على الزبائن بأسعارك ودوامك</span><span data-en>Answering customers with your prices and hours</span></span></li>
+      <li><i><svg viewBox="0 0 24 24"><path d="M5 10l5 9L27-1"/></svg></i><span><span data-ar>إعلانات: الصورة والنص والسعر والشعار</span><span data-en>Posters: photo, text, price and logo</span></span></li>
+      <li><i><svg viewBox="0 0 24 24"><path d="M2 11l7 10L21-6"/></svg></i><span><span data-ar>ملفات وورد وإكسل و PDF</span><span data-en>Word, Excel and PDF files</span></span></li>
+      <li><i><svg viewBox="0 0 24 24"><path d="M4 13l6 6L25-3"/></svg></i><span><span data-ar>فتح البرامج والمواقع والكتابة فيها</span><span data-en>Opening programs and websites and writing in them</span></span></li>
+      <li><i><svg viewBox="0 0 24 24"><path d="M3 10l5 11L23-2"/></svg></i><span><span data-ar>البحث في الإنترنت</span><span data-en>Searching the web</span></span></li>
+      <li><i></i><span><span data-ar>مونتاج فيديو</span><span data-en>Editing videos</span></span><b class="note" style="--r:-3deg"><span data-ar>هاي لأ، لسا بتعلّم</span><span data-en>not yet</span></b></li>
+    </ul></fieldset>
+    <div class="f"><span><span data-ar>نقاط القوة:</span><span data-en>Strengths:</span></span><b style="--r:-.3deg;--y:1px"><span data-ar>ما بزعل، ما بتأخّر، وما ببعت إشي قبل ما أسألك</span><span data-en>I don't sulk, I'm never late, and I ask before I send anything</span></b></div>
+    <div class="f"><span><span data-ar>نقاط الضعف:</span><span data-en>Weaknesses:</span></span><b style="--r:.2deg;--y:2px"><span data-ar>بغلط أحياناً، راجع الأسعار قبل ما تبعت. والصورة بدها مني دقيقة دقيقتين</span><span data-en>I make mistakes, so check the prices. A photo takes me a minute or two</span></b></div>
+    <div class="f"><span><span data-ar>المطلوب من صاحب العمل:</span><span data-en>Needed from the employer:</span></span><b style="--r:-.4deg;--y:1px"><span data-ar>ويندوز ١٠ أو ١١. ومع رام ١٦ بكون مرتاح</span><span data-en>Windows 10 or 11. With 16 GB of memory I'm happy</span></b></div>
+    <div class="end">
+      <div class="sign"><b class="note"><span data-ar>نشمي</span><span data-en>Nashmi</span></b><span><span data-ar>توقيع مقدّم الطلب</span><span data-en>Signature</span></span></div>
+      <div class="stamp"><b><span data-ar>مقبول</span><span data-en>Accepted</span></b><span><span data-ar>تحت التجربة 7 أيام</span><span data-en>on trial for 7 days</span></span></div>
+      <div class="sign date"><b class="note" style="font-size:33px;transform:rotate(-1.5deg)"><span data-ar>٢٤ / ١٢ / ٢٠٢٦</span><span data-en>24 / 12 / 2026</span></b><span><span data-ar>التاريخ</span><span data-en>Date</span></span></div>
+    </div>
+    <div class="foot"><span><span data-ar>الأصل: أبيض. نسخة الزبون: صفراء.</span><span data-en>Original: white. Customer copy: yellow.</span></span></div>
+  </div></section>
+
+  <h3><span data-ar>وهاي من شغله</span><span data-en>Some of his work</span></h3>
+  <div class="work">
+    <figure><img src="a/w1.jpg" width="1080" height="1350" alt=""><figcaption><span data-ar>لكافيه بيبيع تشيز كيك</span><span data-en>For a café with cheesecake</span></figcaption></figure>
+    <figure><img src="a/w2.jpg" width="1080" height="1350" alt=""><figcaption><span data-ar>لمطعم منسف</span><span data-en>For a mansaf restaurant</span></figcaption></figure>
+    <figure><img src="a/w3.jpg" width="1080" height="1350" alt=""><figcaption><span data-ar>ولكافيه تاني. الصور كلها رسمها هو</span><span data-en>For another café. He drew all the photos</span></figcaption></figure>
   </div>
+
+  <h3><span data-ar>كيف توظّفه</span><span data-en>How to hire him</span></h3>
+  <ol class="how">
+    <li><b>1</b><span data-ar>نزّل الملف وافتحه.</span><span data-en>Download the file and open it.</span></li>
+    <li><b>2</b><span data-ar>ويندوز رح يقلّك إنه ما بعرف الناشر، لأنه البرنامج جديد. اكبس «معلومات إضافية»، وبعدها «تشغيل على أي حال».</span><span data-en>Windows will say it does not know the publisher, because the program is new. Press “More info”, then “Run anyway”.</span></li>
+    <li><b>3</b><span data-ar>اختار الذكاء اللي بناسب جهازك. بنزل مرة وحدة، وحجمه من 3 لـ 18 غيغا.</span><span data-en>Choose the AI that fits your PC. It downloads once and has 3 to 18 GB.</span></li>
+  </ol>
 </div>
-<main><div class="in">
-  <h2><span data-ar>ماذا يفعل</span><span data-en>What it does</span></h2>
-  <div class="can">
-    <div><b><span data-ar>يعمل على الجهاز</span><span data-en>Works on the PC</span></b><span data-ar>يفتح البرامج والمواقع ويكتب فيها، ويسألك قبل الإرسال أو الدفع أو الحذف.</span><span data-en>Opens programs and websites and writes in them. It asks you before it sends, pays or deletes.</span></div>
-    <div><b><span data-ar>يصنع إعلانات</span><span data-en>Makes posters</span></b><span data-ar>صورة من كلامك، وفوقها نصك بالعربي والسعر والشعار ورقم الهاتف.</span><span data-en>A photo from your words, with your text, price, logo and phone number on it.</span></div>
-    <div><b><span data-ar>يعمل بدون إنترنت</span><span data-en>Works offline</span></b><span data-ar>بعد التنزيل الأول لا يحتاج إلى الإنترنت، إلا إذا طلبت منه أن يبحث في الويب.</span><span data-en>After the first download it needs the internet only when you ask it to search the web.</span></div>
-  </div>
-  <div class="pics">
-    <figure><img src="img/poster.jpg" width="1080" height="1350" alt="Poster made by Nashmi" loading="lazy"><figcaption><span data-ar>الصورة والتصميم من نشمي. المحل والسعر مثال فقط.</span><span data-en>Photo and layout by Nashmi. The shop and the price are only an example.</span></figcaption></figure>
-    <figure><img data-ar src="img/business-ar.jpg" width="1080" height="1350" alt="إعدادات نشاطك التجاري" loading="lazy"><img data-en src="img/business-en.jpg" width="1080" height="1350" alt="Settings for your business" loading="lazy"><figcaption><span data-ar>تعطيه الشعار والأسعار مرة واحدة، ثم يستخدمها وحده.</span><span data-en>Give it your logo and prices once. After that it uses them by itself.</span></figcaption></figure>
-  </div>
-  <h2><span data-ar>التثبيت</span><span data-en>How to install it</span></h2>
-  <ol data-ar><li>نزّل الملف وافتحه.</li><li>قد يقول ويندوز إن الناشر غير معروف، لأن البرنامج جديد. اضغط «معلومات إضافية» ثم «تشغيل على أي حال».</li><li>اختر الذكاء المناسب لجهازك. يُنزَّل مرة واحدة، وحجمه من 3 إلى 18 غيغابايت.</li></ol>
-  <ol data-en><li>Download the file and open it.</li><li>Windows may say that the publisher is unknown, because the program is new. Press “More info”, then “Run anyway”.</li><li>Choose the AI that fits your PC. It is downloaded once and has 3 to 18 GB.</li></ol>
-</div></main>
-<footer><div class="in"><span data-ar>نشمي قد يخطئ. تأكد من الأسعار والتواريخ والأسماء.</span><span data-en>Nashmi can be wrong. Check prices, dates and names.</span></div></footer>
+<div class="last"><div class="w"><p><span data-ar>جرّبه أسبوع. ما عجبك؟ احذفه.</span><span data-en>Try him for a week. Not happy? Delete him.</span></p>
+  <div class="go pc"><a class="btn" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>وظّفه</span><span data-en>Hire him</span></a></div>
+  <div class="go phone"><a class="btn share" href="#"><span data-ar>ابعته لحالك واتساب</span><span data-en>Send it to yourself</span></a></div></div></div>
 <script>
-const d = document.documentElement, say = (l) => { d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr'; try { localStorage.lang = l; } catch {} };
-let l = 'ar'; try { l = localStorage.lang || (/^ar/i.test(navigator.language) ? 'ar' : new URLSearchParams(location.search).get('lang') || 'ar'); } catch {}
-say(l === 'en' ? 'en' : 'ar'); document.getElementById('lang').onclick = () => say(d.lang === 'ar' ? 'en' : 'ar');
+const d = document.documentElement, T = { ar: 'نشمي بدوّر على شغل', en: 'Nashmi needs a job' };
+const say = (l) => { d.lang = l; d.dir = l === 'ar' ? 'rtl' : 'ltr'; document.title = T[l]; try { localStorage.lang = l; } catch {} document.querySelectorAll('.share').forEach((a) => { a.href = 'https://wa.me/?text=' + encodeURIComponent(T[l] + ' ' + location.origin + location.pathname); }); };
+let l; try { l = localStorage.lang; } catch {} say((new URLSearchParams(location.search).get('lang') || l) === 'en' ? 'en' : 'ar');
+document.getElementById('lang').onclick = () => say(d.lang === 'ar' ? 'en' : 'ar');
 </script>
 </body></html>
