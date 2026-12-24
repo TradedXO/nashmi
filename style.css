@@ -742,27 +742,39 @@ kbd {
   background: var(--ivory);
   padding: clamp(72px, 9vw, 120px) 0;
 }
-.keys {
+.key .w {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: 1fr 1.12fr;
+  grid-template-areas:
+    'say cards'
+    'how cards';
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(40px, 7vw, 112px);
+}
+.say {
+  grid-area: say;
+}
+.keys {
+  grid-area: cards;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: clamp(14px, 1.5vw, 22px);
-  margin-top: 46px;
 }
 .card {
   border-radius: 24px;
   background: linear-gradient(135deg, #26221a, #0c0b09 62%);
   color: #fff;
-  padding: clamp(20px, 1.9vw, 28px);
-  min-height: 268px;
+  padding: clamp(22px, 2.1vw, 32px);
+  min-height: clamp(400px, 34vw, 480px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 24px;
+  gap: 28px;
   box-shadow:
     0 0 0 1px #4a4130,
     0 34px 60px -34px rgba(20, 16, 8, 0.75);
 }
-.card > div {
+.card > div:first-child {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -776,25 +788,31 @@ kbd {
 }
 .card h3 {
   font-weight: 800;
-  font-size: 1.6rem;
-  line-height: 1.5;
-}
-.card small {
-  display: block;
-  color: var(--dim);
-  font-size: 1rem;
+  font-size: 1.7rem;
   line-height: 1.5;
 }
 .card strong {
-  font: 800 clamp(2.9rem, 4.3vw, 4.1rem)/1 Head;
+  font: 800 clamp(4.4rem, 7vw, 6.4rem) / 0.95 Head;
   color: var(--gold-2);
   display: flex;
   align-items: baseline;
   gap: 10px;
 }
 .card strong i {
-  font: 700 1.15rem/1.2 Head;
+  font: 700 1.3rem/1.2 Head;
   font-style: normal;
+}
+.card b {
+  display: block;
+  margin-top: 8px;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.card p {
+  margin-top: 12px;
+  color: var(--dim);
+  font-size: 1rem;
+  line-height: 1.6;
 }
 .card.top {
   background: linear-gradient(135deg, #f0d694, #c79f47);
@@ -804,22 +822,26 @@ kbd {
 .card.top strong {
   color: #171206;
 }
-.card.top small {
+.card.top p {
   color: #4d3b10;
   font-weight: 500;
 }
 .how {
+  grid-area: how;
   counter-reset: n;
-  margin-top: 52px;
+  margin-top: 40px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px clamp(24px, 3.4vw, 52px);
+  gap: 18px;
+  align-content: start;
 }
 .how li {
   counter-increment: n;
   display: flex;
   gap: 16px;
   align-items: baseline;
+}
+.how li > span {
+  text-wrap: pretty;
 }
 .how li::before {
   content: counter(n);
@@ -926,16 +948,17 @@ footer .in {
   }
 }
 @media (max-width: 1020px) {
-  .keys {
-    grid-template-columns: 1fr 1fr;
+  .key .w {
+    grid-template-columns: 1fr;
+    grid-template-areas: 'say' 'cards' 'how';
+    grid-template-rows: none;
+    row-gap: 36px;
+  }
+  .how {
+    margin-top: 0;
   }
   .card {
-    min-height: 220px;
-  }
-}
-@media (max-width: 860px) {
-  .how {
-    grid-template-columns: 1fr;
+    min-height: 340px;
   }
 }
 @media (max-width: 560px) {
@@ -944,16 +967,10 @@ footer .in {
   }
   .card {
     min-height: 0;
-    flex-direction: row;
-    align-items: center;
-    padding: 20px 24px;
-  }
-  .card svg {
-    display: none;
+    gap: 20px;
   }
   .card strong {
-    font-size: 2.8rem;
-    gap: 8px;
+    font-size: 4.2rem;
   }
 }
 @media (max-width: 700px) {
