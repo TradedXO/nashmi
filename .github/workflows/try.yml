@@ -1,0 +1,38 @@
+# Runs our tests on a real Windows. Started by a push of the branch "try", which holds one file with everything that is needed.
+name: Try on Windows
+on:
+  push:
+    branches: [try]
+permissions:
+  contents: write
+jobs:
+  try:
+    runs-on: windows-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [one, two]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Try
+        shell: bash
+        run: |
+          mkdir t
+          tar xJf try.tar.xz -C t
+          bash t/go.sh ${{ matrix.part }} || true
+      - name: Keep the results
+        if: always()
+        shell: bash
+        run: |
+          git config user.name nashmi
+          git config user.email nashmi@users.noreply.github.com
+          mkdir -p t/result
+          cp -r t/result "$RUNNER_TEMP/result"
+          rm -rf t
+          git checkout --orphan r
+          git rm -rfq . || true
+          cp -r "$RUNNER_TEMP/result/." .
+          git add -A
+          git commit -qm "Results" --allow-empty
+          git push -f origin HEAD:refs/heads/try-${{ matrix.part }}
