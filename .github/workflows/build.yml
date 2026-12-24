@@ -1,0 +1,29 @@
+# Builds the Windows setup from public parts and our own small kit, compares it with the tested one, and publishes it.
+name: Release
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the setup
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq nsis
+          mkdir kit
+          tar xJf kit.tar.xz -C kit
+          python3 kit/build.py
+          mv kit/Nashmi-Setup.exe .
+          sha256sum -c sums.txt
+      - name: Publish
+        run: |
+          v="$(cat version.txt)"
+          gh release create "v$v" Nashmi-Setup.exe latest.json --repo "$GITHUB_REPOSITORY" --target main --title "Nashmi $v" --notes-file text.md
+      - name: Remove the upload
+        run: git push origin --delete upload
