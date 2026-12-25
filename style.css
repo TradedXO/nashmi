@@ -405,7 +405,7 @@ nav .btn {
   color: #f3dca4;
 }
 
-/* what it does: three rows, each with a piece of the program */
+/* what it does: five rows, each with a piece of the program */
 .rows {
   background: var(--ivory);
   padding: clamp(72px, 9vw, 128px) 0;
@@ -546,6 +546,100 @@ nav .btn {
   background: var(--gold-2);
   color: #171206;
   margin-inline-end: 8px;
+}
+/* a whole website */
+.site {
+  display: grid;
+  gap: 16px;
+}
+.cust.me {
+  justify-self: end;
+  background: var(--sand, #f1eadb);
+  border-color: transparent;
+  border-start-start-radius: 20px;
+  border-end-end-radius: 6px;
+}
+.files {
+  overflow: hidden;
+}
+.files li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 15px 24px;
+  border-bottom: 1px solid var(--line);
+}
+.files s {
+  color: var(--muted);
+  margin-inline-end: 12px;
+}
+.files li b {
+  background: #f2dfb1;
+  border-radius: 7px;
+  padding: 2px 11px;
+}
+.files .end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px 14px 24px;
+  color: var(--muted);
+}
+[dir='rtl'] .files .end {
+  padding: 14px 24px 14px 16px;
+}
+
+.files .mini {
+  color: var(--ink);
+}
+/* a question with buttons, and what it remembers */
+.quest .sure {
+  margin: 0;
+}
+.quest .sure ol {
+  counter-reset: q;
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+.quest .sure li {
+  counter-increment: q;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #2a2723;
+  color: #f6f3eb;
+}
+.quest .sure li::before {
+  margin: 0;
+  content: counter(q);
+  position: static;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 8px;
+  background: #3a352e;
+  font-size: 0.85rem;
+}
+.quest .sure li:first-child::before {
+  background: var(--gold);
+  color: #17130a;
+}
+.quest > p {
+  margin: 22px 4px 2px;
+  color: #d9d4c8;
+}
+.quest > p small {
+  display: block;
+  color: var(--gold);
+  font-size: 0.9rem;
+  margin-bottom: 2px;
 }
 .sheet {
   overflow: hidden;

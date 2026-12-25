@@ -4,18 +4,18 @@ const d = document.documentElement,
 // ---- which AI fits: the same table as in the program
 const AI = {
   light: {
-    ar: ['نشمي الخفيف', 'يكتب ويترجم ويفتح البرامج والمواقع وينفذ الأعمال البسيطة.', '3.1 غيغابايت'],
-    en: ['Nashmi Light', 'Writes, translates, opens programs and websites and does simple jobs.', '3.1 GB'],
+    ar: ['نيون 3', 'يكتب ويترجم ويفتح البرامج والمواقع وينفذ الأعمال البسيطة.', '3.1 غيغابايت'],
+    en: ['Neon 3', 'Writes, translates, opens programs and websites and does simple jobs.', '3.1 GB'],
   },
   medium: {
-    ar: ['نشمي المتوسط', 'للكتابة اليومية والترجمة والملفات والإعلانات.', '6.0 غيغابايت'],
-    en: ['Nashmi Medium', 'For daily writing, translation, files and posters.', '6.0 GB'],
+    ar: ['فيغا 3', 'للكتابة اليومية والترجمة والملفات والإعلانات.', '6.0 غيغابايت'],
+    en: ['Vega 3', 'For daily writing, translation, files and posters.', '6.0 GB'],
   },
   strong: {
-    ar: ['نشمي القوي', 'معرفته أوسع بكثير وعربيته أفضل.', '12.6 غيغابايت'],
-    en: ['Nashmi Strong', 'Knows much more and writes better Arabic.', '12.6 GB'],
+    ar: ['أوريون 3', 'معرفته أوسع بكثير وعربيته أفضل.', '12.6 غيغابايت'],
+    en: ['Orion 3', 'Knows much more and writes better Arabic.', '12.6 GB'],
   },
-  max: { ar: ['نشمي ماكس', 'الأقوى من كل النسخ.', '18.1 غيغابايت'], en: ['Nashmi Max', 'The strongest of them all.', '18.1 GB'] },
+  max: { ar: ['زينيث 3', 'الأقوى من كل النسخ.', '18.1 غيغابايت'], en: ['Zenith 3', 'The strongest of them all.', '18.1 GB'] },
 };
 const FIT = [
     ['light', 'medium', 'strong'],
@@ -31,7 +31,7 @@ const fit = () => {
   $('ai').textContent = a[0];
   $('aiText').textContent = a[1];
   $('aiSize').textContent = a[2];
-  $('aiSpeed').textContent = SPEED[l][vga];
+  $('aiSpeed').textContent = FIT[ram][vga] === 'strong' && vga === 1 ? { ar: 'يأخذ وقته، وفيغا 3 أسرع', en: 'Takes its time, Vega 3 is quicker' }[l] : SPEED[l][vga];
 };
 const seg = (id, set) =>
   [...$(id).children].forEach((b, i, all) => {
