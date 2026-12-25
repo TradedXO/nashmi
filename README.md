@@ -8,11 +8,7 @@
   <a href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><img src="a/get-en.png" alt="Download for Windows" height="56"></a>
 </p>
 
-<p align="center">
-  <a href="https://tradedxo.github.io/nashmi/">الموقع · Website</a> &nbsp;|&nbsp;
-  <a href="https://github.com/TradedXO/nashmi/releases/latest">آخر نسخة · Latest version</a> &nbsp;|&nbsp;
-  <a href="#english">English</a>
-</p>
+<p align="center" dir="rtl"><a href="https://tradedxo.github.io/nashmi/">الموقع</a> &nbsp;|&nbsp; <a href="https://github.com/TradedXO/nashmi/releases/latest">آخر نسخة</a> &nbsp;|&nbsp; <a href="#english">English</a></p>
 
 <div dir="rtl">
 
@@ -57,6 +53,8 @@
 <a id="english"></a>
 
 ## Nashmi, an AI for your shop
+
+[Website](https://tradedxo.github.io/nashmi/) | [Latest version](https://github.com/TradedXO/nashmi/releases/latest)
 
 It runs on your own PC and understands Arabic the way people speak it, and English too. Just tell it what you need:
 
