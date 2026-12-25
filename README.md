@@ -40,6 +40,8 @@
 
 سعر برو مع الاشتراك السنوي (120 ديناراً مقدماً)، أو 12 ديناراً لكل شهر وحده. أول 7 أيام معك كل ما في برو.
 
+**للشراء أو السؤال، واتساب:** <a href="https://wa.me/962770149479"><bdi dir="ltr">0770149479</bdi></a>
+
 ### قبل التنزيل
 
 - ويندوز 10 أو 11، وذاكرة 8 غيغابايت على الأقل. ومع 16 غيغابايت وكرت شاشة يصير أذكى وأسرع.
@@ -78,6 +80,8 @@ It runs on your own PC and understands Arabic the way people speak it, and Engli
 | No daily limit on questions | For one shop | For the office, 5 PCs | For companies with branches, 10 PCs |
 
 The Pro price is with the yearly plan (120 JOD up front), or 12 JOD month by month. Your first 7 days include everything in Pro.
+
+**To buy or ask, WhatsApp:** [0770149479](https://wa.me/962770149479)
 
 ### Before you download
 

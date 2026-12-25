@@ -875,6 +875,34 @@ kbd {
   min-width: 0.8em;
 }
 
+.wa {
+  margin-top: 44px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+  font-size: 1.15rem;
+}
+.wa a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 24px;
+  background: #1f7a4d;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.wa a:hover {
+  background: #196540;
+}
+.wa svg {
+  width: 21px;
+  height: 21px;
+}
+
 .faq {
   padding: clamp(72px, 9vw, 120px) 0;
 }
