@@ -1,0 +1,81 @@
+
+added 14 packages in 2s
+LICENSE
+LICENSES.chromium.html
+chrome_100_percent.pak
+-rw-r--r-- 1 runneradmin 197121 2215692 Dec 26 14:44 photos.zip
+-rw-r--r-- 1 runneradmin 197121  800780 Dec 26 14:44 still.zip
+
+7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+
+Scanning the drive for archives:
+1 file, 2215692 bytes (2164 KiB)
+
+Extracting archive: ..\..\..\photos.zip
+--
+Path = ..\..\..\photos.zip
+Type = zip
+Physical Size = 2215692
+
+Everything is Ok
+
+Files: 2
+Size:       2367314
+Compressed: 2215692
+
+7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+
+Scanning the drive for archives:
+1 file, 800780 bytes (783 KiB)
+
+Extracting archive: ..\..\..\still.zip
+--
+Path = ..\..\..\still.zip
+Type = zip
+Physical Size = 800780
+
+Everything is Ok
+
+Files: 9
+Size:       1792793
+Compressed: 800780
+engine D:\a\nashmi\nashmi\t\setup\resources\engine\llama-server.exe
+models:
+total 3033932
+drwxr-xr-x 1 runneradmin 197121          0 Dec 26 14:44 .
+drwxr-xr-x 1 runneradmin 197121          0 Dec 26 14:44 ..
+-rw-r--r-- 1 runneradmin 197121 3106738272 Dec 26 14:44 gemma-4-E2B-it-Q4_K_M.gguf
+
+setup/resources/engine:
+total 58836
+drwxr-xr-x 1 runneradmin 197121        0 Dec 26 14:44 .
+drwxr-xr-x 1 runneradmin 197121        0 Dec 26 14:44 ..
+-rwxr-xr-x 1 runneradmin 197121   892416 Dec 26 13:49 ggml-base.dll
+-rwxr-xr-x 1 runneradmin 197121  1545728 Dec 26 13:49 ggml-cpu-alderlake.dll
+-rwxr-xr-x 1 runneradmin 197121  1783296 Dec 26 13:49 ggml-cpu-cannonlake.dll
+-rwxr-xr-x 1 runneradmin 197121  1751040 Dec 26 13:49 ggml-cpu-cascadelake.dll
+-rwxr-xr-x 1 runneradmin 197121  1760256 Dec 26 13:49 ggml-cpu-cooperlake.dll
+-rwxr-xr-x 1 runneradmin 197121  1554432 Dec 26 13:49 ggml-cpu-haswell.dll
+-rwxr-xr-x 1 runneradmin 197121  1761792 Dec 26 13:49 ggml-cpu-icelake.dll
+-rwxr-xr-x 1 runneradmin 197121  1420800 Dec 26 13:49 ggml-cpu-ivybridge.dll
+-rwxr-xr-x 1 runneradmin 197121  1415680 Dec 26 13:49 ggml-cpu-piledriver.dll
+-rwxr-xr-x 1 runneradmin 197121  1392128 Dec 26 13:49 ggml-cpu-sandybridge.dll
+-rwxr-xr-x 1 runneradmin 197121  2040320 Dec 26 13:49 ggml-cpu-sapphirerapids.dll
+-rwxr-xr-x 1 runneradmin 197121  1775104 Dec 26 13:49 ggml-cpu-skylakex.dll
+-rwxr-xr-x 1 runneradmin 197121  1014272 Dec 26 13:49 ggml-cpu-sse42.dll
+-rwxr-xr-x 1 runneradmin 197121  1002496 Dec 26 13:49 ggml-cpu-x64.dll
+-rwxr-xr-x 1 runneradmin 197121  1771008 Dec 26 13:49 ggml-cpu-zen4.dll
+-rwxr-xr-x 1 runneradmin 197121  8512000 Dec 26 13:49 ggml-vulkan.dll
+-rwxr-xr-x 1 runneradmin 197121    78848 Dec 26 13:49 ggml.dll
+-rwxr-xr-x 1 runneradmin 197121   856064 Dec 26 13:49 libomp.dll
+-rwxr-xr-x 1 runneradmin 197121  8945664 Dec 26 13:49 llama-common.dll
+-rwxr-xr-x 1 runneradmin 197121 10678784 Dec 26 13:49 llama-server-impl.dll
+-rwxr-xr-x 1 runneradmin 197121    10240 Dec 26 13:49 llama-server.exe
+-rwxr-xr-x 1 runneradmin 197121  4719104 Dec 26 13:49 llama.dll
+-rwxr-xr-x 1 runneradmin 197121  3515904 Dec 26 13:49 mtmd.dll
+total 5924032
+drwxr-xr-x 1 runneradmin 197121          0 Dec 26 14:48 .
+drwxr-xr-x 1 runneradmin 197121          0 Dec 26 14:44 ..
+-rw-r--r-- 1 runneradmin 197121 4977171584 Dec 26 14:48 gemma-4-E4B-it-Q4_K_M.gguf
+-rw-r--r-- 1 runneradmin 197121  990372672 Dec 26 14:48 gemma-4-E4B-pictures-F16.gguf
+-rw-r--r-- 1 runneradmin 197121   98653248 Dec 26 14:48 mtp-gemma-4-E4B-it.gguf

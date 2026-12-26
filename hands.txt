@@ -1,0 +1,255 @@
+protocol
+  pass  ends with 0 when the pipe closes
+  pass  one answer for each request, in order
+  pass  bad JSON
+  pass  unknown commands
+  pass  escapes, CRLF and missing arguments
+  pass  hello
+  pass  byte order mark, a line of 5 MB, a last line without a break
+  pass  300 requests at once
+windows
+  pass  lists both, the front one first
+  pass  fields of a window
+  pass  titles without hidden characters
+  pass  focus brings a window to the front
+  pass  a minimized window is listed with its normal size
+  pass  look and shot say when it is minimized
+  pass  focus restores it
+  pass  front
+  pass  front says that a password field has the keyboard
+  pass  front names the thing with the keyboard
+  pass  a closed window
+look
+  pass  has the window and numbers from 1
+  pass  a button with its place
+  pass  a disabled button
+  pass  a field is called like its label
+  pass  a field that only points to its label
+  pass  a password field shows that it is one and no text
+  pass  the text of a password is nowhere
+  pass  check boxes and radio buttons
+  pass  combo box and slider
+  pass  a list shows only the rows on the screen
+  pass  menus
+  pass  a hostile name becomes one clean line
+  pass  names have at most 100 characters
+  pass  a long text: 300 characters, the rest as text
+  pass  fields for several lines, and how long their text is
+  pass  a field for one line
+  pass  not even the length of a password is told
+  pass  not too much text
+  pass  labels are not repeated
+  pass  in the order of the program
+  pass  max and more
+  pass  bad max
+  pass  only what lies in this part
+  pass  what was found there can be used
+  pass  a part outside is empty
+  pass  a bad part
+  pass  a list that goes on below
+  pass  look without a window takes the one in front
+act
+  pass  click a button
+  pass  click a check box
+  pass  toggle
+  pass  click a radio button
+  pass  select a row
+  pass  set a field and read it back
+  pass  empty a field
+  pass  set several lines
+  pass  set a document by typing
+  pass  text items cannot be set
+  pass  set a slider, also with Arabic digits
+  pass  a number that does not fit
+  pass  choose from a list by its words
+  pass  words that are not in the list
+  pass  a combo box that takes any text, and its program notices
+  pass  a password is never set
+  pass  but the cursor may go there
+  pass  click a field
+  pass  a disabled button
+  pass  expand and collapse
+  pass  an open list comes first
+  pass  and only once
+  pass  choose in an open list
+  pass  collapse
+  pass  show
+  pass  things that do not work
+  pass  bad arguments
+  pass  a button that changes its name
+  pass  a thing that is gone
+  pass  a thing that was switched off
+  pass  the look before the last one still counts
+  pass  an older one does not
+  pass  a button that opens a dialog
+  pass  the dialog is in front
+  pass  seen from the window behind, the dialog comes first
+  pass  the window behind cannot be used now
+  pass  answer the dialog
+  pass  and go on
+   menu 0 mouse 1 New جديد , 2 Open... , 3 View collapsed, 4 Exit , 41 File expanded, 42 Help collapsed {"hwnd":"328258","title":"Nashmi test window نافذة","app":"testwin.exe","name":"testwin","pid":9032,"x":47,"y":40,"w":746,"h":593,"front":true,"min":false}
+menus
+  pass  an open menu comes first
+  pass  press an entry
+  pass  a context menu
+  pass  press in a context menu
+  FAIL  menus by keyboard  <- "Nashmi test window نافذة"
+  pass  escape closes a message
+type
+  pass  every character arrives
+  pass  line breaks are Shift+Enter
+  pass  or Enter when asked
+  pass  1489 characters without a loss
+  pass  typing stops when Tab leads into a password field
+  pass  nothing is typed into a password field
+  pass  not letter by letter either
+  pass  but Tab leads out of it
+  pass  another window is in front
+  pass  typing stops when another window comes to the front
+  pass  bad arguments
+paste
+  pass  a field gets the whole text at once
+  pass  the text that was copied before is back
+  pass  a second time
+  pass  lines stay lines, and Enter is not pressed
+  pass  files that were cut are back
+  pass  an empty clipboard is empty again
+  pass  a copied password is not touched
+  pass  a sum is typed
+  pass  a program that does not know Ctrl+V gets the letters
+  pass  a program that pastes late does not find what was copied
+selection
+  pass  front tells the text and that it is selected
+  pass  typing goes behind the selected text
+  pass  afterwards nothing is selected
+  pass  also when only a part is selected
+  pass  over: the selected text is replaced
+  pass  Arabic text
+  pass  front: the first 300 characters of a document
+  pass  a whole document stays
+  pass  the text of the next field after a Tab stays as well
+  FAIL  a field that only knows keys  <- " safe"
+  pass  a password field: no text, no selection
+  pass  and it is not typed into
+  skip  a program that cannot select
+key
+  FAIL  key Ctrl + Shift + T  <- ""
+  FAIL  key f5  <- ""
+  FAIL  key F12  <- "ctrl+shift+84"
+  FAIL  key ctrl++  <- "116,123,ctrl+187"
+  pass  17 keys and combinations
+  pass  single characters
+  pass  repeat
+  pass  18 forbidden combinations are refused
+  pass  13 unknown keys
+  pass  bad repeat
+  pass  alt+f4
+mouse
+  pass  click
+  pass  move, to the pixel
+  pass  double and right
+  pass  scroll
+  pass  scroll without a place
+  pass  bad arguments
+  pass  a window behind another one comes to the front first
+  pass  a place under a window that stays on top
+  pass  a place outside the window
+  pass  nothing was pressed
+   {"lines":[{"text":"Nashmi test window öJLi","x":78,"y":51,"w":135,"h":10},{"text":"File Help","x":56,"y":76,"w":57,"h":13},{"text":"Full name / Jots-II P-.-OYI","x":69,"y":108,"w":139,"h":14},{"text":"Pass,vord","x":69,"y":138,"w":54,"h":11},{"text":"Notes","x":69,"y":169,"w":32,"h":10},{"text":"Save /","x":95,"y":279,"w":38,"h":13},{"text":"Hang","x":114,"y":314,"w":28,"h":13},{"text":"Omar","x":275,"y":110,"w":32,"h":10},{"text":"First line","x":275,"y":169,"w":49,"h":11},{"text":"cannot change","x":275,"y":245,"w":83,"h":14},{"text":"o","x":718,"y":50,"w":11,"h":11},{"text":"Line 1 of a letter a-II-Wy. Line 2 of a letter","x":500,"y":424,"w":233,"h":14},{"text":"a-Jl.-wj. Line 3 of a letter a-Jl.-wj. Line 4 of a","x":499,"y":440,"w":240,"h":14},{"text":"letter a-II-vo. Line 5 of a letter a-II-vo. Line 6","x":500,"y":456,"w":248,"h":14},{"text":"of a letter a-Jl.-wj. Line 7 of a letter","x":500,"y":472,"w":195,"h":14},{"text":"Line 8 of a letter a-Jl.-wj. Line 9 of a letter","x":500,"y":488,"w":233,"h":14},{"text":"a-Jl.-w,. Line 10 of a letter a-II-Wy. Line 11 of","x":499,"y":504,"w":244,"h":14},{"text":"a letter a-II-vo. Line 12 of a letter","x":500,"y":520,"w":187,"h":14},{"text":"Line 13 of a letter a-II-vo. Line 14 of a letter","x":500,"y":536,"w":247,"h":14},{"text":"x","x":764,"y":50,"w":11,"h":11},{"text":"Open dialog","x":225,"y":279,"w":67,"h":14},{"text":"Rename me 0","x":219,"y":314,"w":79,"h":10},{"text":"Disabled one","x":351,"y":279,"w":72,"h":10},{"text":"Ev
+read
+  pass  it reads words
+  pass  the helper is still there
+  pass  a window that is gone
+more
+  pass  drag: down, on the way, up
+  pass  drag to a place outside
+  pass  left and right half
+  pass  large and back
+  pass  small
+  pass  and up again
+  pass  the desktop
+  pass  nonsense
+  pass  close
+  skip  the volume (no speakers here)
+  pass  dark and light
+  pass  a browser that is none
+shot
+  pass  the whole window
+  pass  smaller
+  pass  is a JPEG
+  pass  a small window is made larger, at most twice
+  pass  the whole screen
+  pass  bad arguments
+  pass  a window behind another one draws itself
+  skip  colours in the pictures
+mark
+  skip  colours on the screen
+  pass  clicks go through it
+  pass  it takes no focus and is not in the list
+  pass  bad arguments
+  pass  unmark twice
+idle
+  pass  goes up
+  pass  our own keys and clicks do not count
+  skip  the person moves the mouse
+launch
+  pass  apps as in the Start menu
+  skip  launching the test window from the Start menu
+   in front after that: {"hwnd":"1180206","title":"","app":"openwith.exe","name":"Pick an app","pid":6216,"x":288,"y":146,"w":448,"h":475,"front":true,"min":false}
+open
+  pass  35 kinds of programs and scripts are refused
+  pass  and with tricks in the name
+  pass  16 places and addresses are refused
+  pass  11 pieces of nonsense
+  pass  a file that is not there
+  pass  a kind that no program opens
+  skip  opening the text file
+stuck
+  pass  a window that does not answer
+  pass  other windows still work
+  pass  typing into it is given up
+  pass  and it works again afterwards
+  skip  a stuck UI Automation
+closing
+  pass  a window that closes between look and act
+  pass  press the close button
+own
+  pass  the window of our own app can be named, but not read
+  pass  nor used
+  pass  and is still named as the front window
+commands
+  pass  command windows take no keys and clicks from us
+  pass  but can be looked at
+  pass  Enter in a folder window, when it is not known what is selected
+  pass  a double click there
+  pass  a single click there
+browser
+  skip  a browser that is just waking up
+pages
+  skip  imitated windows
+plain
+  skip  a program without any help
+many
+  skip  time for a list of 20000 rows is only an indication here
+  pass  a list of 20000 rows: the visible ones, quickly
+  pass  it goes on in both directions
+ending
+  pass  the pipe closes while a ring is showing: gone at once
+  skip  the ring itself
+  skip  the pipe closes while a look hangs
+  pass  a helper started by a window
+  pass  its parent is killed: gone too
+  pass  nobody reads the answers any more
+  pass  the pipe closes while it types: no more keys
+client
+  pass  calls at the same time
+  pass  a program that is not there
+  pass  stop() ends typing
+  pass  and no more keys come
+  pass  the next call starts it again
+  pass  a call that takes too long
+  pass  a helper that dies
+  pass  is started again
+  pass  close() is for good
+
+203 passed, 6 failed, 14 skipped, 146 s

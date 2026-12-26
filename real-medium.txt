@@ -1,0 +1,47 @@
+windows 10.0.26100 Windows Server 2025 Datacenter cores 4 memory 16.0
+   chrome is Chrome
+   [app] front job Garden game - Google Chrome null null Hotels in Aqab X | li äJSi...öß-oJl X | 0 127.0.O.1:8123/game | e Shop | e Pressed Start g X | e Garden game | Continue where you left off: Chrome can restore your tabs every time you restart. To turn this on, go to Settings. | Garden game | Start game | High scores | Options
+   asked: Press "⁨red heart in the game⁩" in Google Chrome? Garden game - Google Chrome Yes No | 
+   steps: done Used the mouse on "⁨red heart in the game⁩"1 min 38 s
+
+heart | click the red heart in the game (103s)
+  I pressed "⁨red heart in the game⁩".
+   steps: ai Read your question3 s > done Read the window > ai Thought about the next step11 s > ai Wrote the answer10 s
+
+see | what do you see on my screen? (25s)
+  I see a Google Chrome window open with several tabs. The currently selected tab is titled "Pressed heart - Memory usage - 19.8 MB", and the address bar shows "127.0.0.1:8123/game".
+   [app] front job Garden game - Google Chrome null null e Hotels in; X | 0 127.0.O.1:8123/game | e Shop | e Pressed St x | e Pressed h: | e Garden ge | Continue where you left off: Chrome can restore your tabs every time you restart. To turn this on, go to Settings. | Garden game | Start game | High scores | Options
+   asked: Press "⁨الكرة الصفراء⁩" in Google Chrome? Garden game - Google Chrome Yes No | 
+   steps: done Used the mouse on "⁨الكرة الصفراء⁩"42 s
+
+ball | اضغط على الكرة الصفراء (46s)
+  ضغطت «⁨الكرة الصفراء⁩».
+   [app] notepad {"text":"Typed it.\nWindow: \"*Untitled - Notepad\" (Notepad)\n1 document \"Text Editor\" = \"Waves crash on the shore, / Blue expanse forevermore. / Salty breeze blows free, / Ocean's mystery.\" (cursor here)\n  Ln 4, Col 17 100% Windows (CRLF) UTF-8\n2 menuitem \"File\" (collapsed)\n3 menuitem \"Edit\" (collapsed)\n4 menuitem \"Format\" (collapsed)\n5 menuitem \"View\" (collapsed)\n6 menuitem \" {
+  hwnd: '197250',
+  title: '*Untitled - Notepad',
+  app: 'notepad.exe',
+  name: 'Notepad'
+   steps: ai Wrote the answer9 s > done Typed: Waves crash on the shore, Blue expanse forevermore. Salty breeze blows free, Ocean's myste…4 s
+
+note | open notepad and write a short poem about the sea (14s)
+  I wrote it in Notepad.
+   steps: done Saved ⁨sea.txt⁩
+
+save | save it on the desktop as sea.txt (1s)
+  Saved ⁨sea.txt⁩ in ⁨Desktop⁩ and opened it in Notepad.
+   steps: done Typed: 125*8=3 s
+
+calc | open the calculator and work out 125 * 8 (3s)
+  125 × 8 = 1,000
+   steps: ai Read your question1 min 29 s > done Opened ⁨wikipedia.org⁩2 s > ai Thought about the next step16 s > done Wrote in "⁨Search Wikipedia⁩": Petra3 s > ai Thought about the next step13 s > ai Wrote the answer4 s
+
+wiki | open wikipedia.org in chrome and search for Petra (128s)
+  I found the Wikipedia page for Petra. It looks like a big place!
+Desktop: list.csv | notes about umrah.txt | sea.txt | اجتماع.txt | مستندات | مستندات\list.csv | مستندات\notes about umrah.txt
+Documents: Fruits prices.xlsx | My Music | My Pictures | My Videos | Visual Studio 18 | Visual Studio 18\Code Snippets | Visual Studio 18\Code Snippets\JavaScript | Visual Studio 18\Code Snippets\Python | Visual Studio 18\Code Snippets\SQL_SSDT | Visual Studio 18\Code Snippets\TypeScript | Visual Studio 18\Code Snippets\Visual Basic | Visual Studio 18\Code Snippets\Visual C# | Visual Studio 18\Code Snippets\Visual C++ | Visual Studio 18\Code Snippets\Visual Web Developer | Visual Studio 18\Code Snippets\XAML | Visual Studio 18\Code Snippets\XML | Visual Studio 18\Templates | Visual Studio 18\Templates\ItemTemplates | Visual Studio 18\Templates\ProjectTemplates | فاتورة أحمد.pdf
+Downloads: invoice 2041.txt
+Pictures: cake - مربعة.jpg | cake 2.jpg | cake.jpg | صورة الشاشة 2026-12-26 14-46-19.png
+
+windows at the end: [["electron.exe","Nashmi"],["chrome.exe","Petra - Wikipedia - Google Chrome"],["win32calc.exe","Calculator"],["notepad.exe","sea.txt - Notepad"],["notepad.exe","*Untitled - Notepad"],["notepad.exe","اجتماع.txt - Notepad"],["explorer.exe","Downloads - File Explorer"],["notepad.exe","*Untitled - Notepad"],["systempropertiesperformance.exe","System Properties"],["windowsterminal.exe","Default"]]
+   [app] Debugger ending on ws://127.0.0.1:62908/820b36e3-3a2c-4de5-a05d-f55b7dd462bb
+For help, see: https://nodejs.org/learn/getting-started/debugging

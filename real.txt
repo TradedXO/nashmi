@@ -1,0 +1,145 @@
+windows 10.0.26100 Windows Server 2025 Datacenter cores 4 memory 16.0
+   total: يكلفك / 165 دينار / تربح / 41 دينار / السعر / 206 دينار / 103 دينار للشخص | message: أهلاً وسهلاً 👋 / العقبة، 3 ليالي، عدد الأشخاص: 2 / السعر: 103 دينار للشخص، والمجموع 206 دينار / السعر يشمل: فندق، مواصلات / السعر حسب التوفر وقت الحجز. / Coffee Corner
+
+price | احسب سعر العقبة 3 ليالي لشخصين فندق 45 مواصلات 30 ربح 20 (2s)
+  ⁨العقبة⁩، الليالي: 3، الأشخاص: 2: 206 دينار، 103 دينار للشخص. / يكلفك 165 دينار وتربح 41 دينار.
+   chrome is Chrome
+   offer: Red Sea Palace Hotel / 210 USD / لكل الإقامة
+   offer: City Tower Hotel / 141.50 USD / لكل الإقامة
+   offer: Coral Bay Resort / 1,389 USD / لكل الإقامة
+   total: يكلفك / 189.10 دينار / تربح / 20.90 دينار / السعر / 210 دينار / 105 دينار للشخص | message: أهلاً وسهلاً 👋 / 3 ليالي، عدد الأشخاص: 2 / السعر: 105 دينار للشخص، والمجموع 210 دينار / السعر يشمل: Red Sea Palace Hotel، فيزا / السعر حسب التوفر وقت الحجز. / Coffee Corner
+
+page | سعرلي هاد لشخصين فيزا 20 ربح 10 (3s)
+  قرأت أسعاراً: 3 في هذه الصفحة. اختر واحداً فأحسب لك السعر.
+   steps: done حفظ ⁨cake - مربعة.⁦jpg⁩⁩
+
+photo | حسّن الإضاءة وخليها مربعة لإنستغرام (3s)
+  كانت الإضاءة جيدة، لذلك غيّرت القليل جداً. قصصتها على شكل مربع. الصورة الأصلية بقيت كما هي.
+
+book | احجز لسارة بكرا الساعة 5 قص شعر (1s)
+  حجزت: سارة، غداً الأحد الساعة 5:00 مساءً، قص شعر.
+   steps: ai فكّر جيداً30 ث
+
+coming | مين جاي بكرا؟ (31s)
+  غداً الأحد / 5:00 مساءً: سارة (قص شعر)
+   steps: done كتب في الحسابات
+
+sold | بعت بـ 350 (1s)
+  سجلت مبيعات: 350 دينار. / هذا الشهر: دخل 350، مصروف 0، الصافي 350 دينار.
+
+day | سكر اليوم (1s)
+  350 دينار بقي اليوم. / دخل: 350 دينار / خرج: 0 دينار / غداً: / 5:00 مساءً: سارة (قص شعر)
+   steps: done فتح الفيديو «⁨المكمورة...أكلة أردنية شعبية قديمة تشتهر في الشمال⁩»1 ث
+
+video | افتح كروم وافتح فيديو يوتيوب (2s)
+  فتحت لك هذا الفيديو على يوتيوب: «⁨المكمورة...أكلة أردنية شعبية قديمة تشتهر في الشمال⁩». قل لي اسماً أو موضوعاً إن أردت فيديو معيناً.
+   [app] notepad {"text":"Typed it.\nWindow: \"*Untitled - Notepad\" (Notepad). As before, with these changes:\n1 document \"Text Editor\" = \"الدوام اليوم من 9 إلى 5\" (cursor here)\n  Ln 1, Col 24 100% Windows (CRLF) UTF-8","note":"typed \"الدوام اليوم من 9 إلى 5\"","stop":true} {
+  hwnd: '1311370',
+  title: '*Untitled - Notepad',
+  app: 'notepad.exe',
+  name: 'Notepad',
+  pid: 6000,
+  x: 33,
+  y: 26,
+  w: 754,
+  h: 512,
+  front: true,
+  min: false
+}
+   steps: done كتب: الدوام اليوم من 9 إلى 53 ث
+
+note | افتح المفكرة واكتب: الدوام اليوم من 9 إلى 5 (3s)
+  كتبته لك في المفكرة.
+   [app] notepad {"text":"Typed it.\nWindow: \"*Untitled - Notepad\" (Notepad). As before, with these changes:\n1 document \"Text Editor\" = \"الدوام اليوم من 9 إلى 5 / قائمة مشتريات: خبز، حليب، بيض\" (cursor here)\n  Ln 2, Col 28 100% Windows (CRLF) UTF-8","note":"typed \"قائمة مشتريات: خبز، حليب، بيض\"","stop":true} {
+  hwnd: '1311370',
+  title: '*Untitled - Notepad',
+  app: 'notepad.exe',
+  name: 'Notepad',
+  pid: 6000,
+  x: 33,
+  y: 26,
+  w: 754,
+  h: 512,
+  front: true,
+  min: false
+}
+   steps: done كتب: قائمة مشتريات: خبز، حليب، بيض2 ث
+
+note2 | افتح المفكرة واكتب قائمة مشتريات: خبز، حليب، بيض (3s)
+  كتبته لك في المفكرة.
+   steps: done التقط صورة الشاشة
+
+shot | خذ سكرين شوت (1s)
+  هذه صورة الشاشة. حفظتها في مجلد الصور.
+   [app] make_file "# فاتورة\n\nإلى: أحمد\n\nالتاريخ: 26/12/2026\n\n| الصنف | الكمية | السعر | المجموع |\n|---|---|---|---|\n| Latte | 2 | 2.75 دينار | 5.50 دينار |\n| Cheesecake | 1 | 3 دينار | 3 دينار |\n| **المجموع** | | | **8.50 دينار** |\n"
+   steps: done جهّز ⁨فاتورة أحمد.⁦pdf⁩⁩
+
+invoice | اعمل فاتورة لأحمد: 2 لاتيه و 1 تشيز كيك (1s)
+  الملف جاهز: ⁨فاتورة أحمد.pdf⁩. المجموع 8.50 دينار. قل لي إن أردت تغيير شيء فيه.
+   steps: done تذكير غداً الأحد الساعة 10:00 صباحاً: ⁨اتصل بأحمد⁩
+
+remind | ذكرني بكرا الساعة 10 اتصل بأحمد (1s)
+  سأذكرك غداً الأحد الساعة 10:00 صباحاً: «⁨اتصل بأحمد⁩». سيبقى نشمي بجانب الساعة حتى يذكرك، ولو أغلقت نافذته.
+   steps: ai قرأ سؤالك4 ث > ai كتب الجواب16 ث
+
+post | اكتب بوست انستغرام لعرض التشيز كيك بـ 3 دنانير (20s)
+  إليك البوست: / عنوان جذاب: يومك محتاج لمسة حلاوة؟ 🍰✨ / النص: لا تفوتوا تشيز كيكنا اللذيذ! طعم يفتح النفس ويخلي يومك أحلى. متوفر الآن بسعر 3 دنانير فقط! تعالوا زورونا في كوفي كورنر. / معلومات إضافية: / 📍 العنوان: Rainbow Street, Amman / ⏰ ساعات العمل: من 8:00 صباحاً حتى 11:00 مساءً / 📞 للتواصل: 079 555 1234 / #تشيزكيك #كوفي_كورنر #عمان #حلويات #قهوة #Amman
+
+weather | كيف الطقس بكرا في عمان؟ (1s)
+  الجو في عمّان غداً الأحد 27 كانون الأول: 18 درجة نهاراً و9 ليلاً، غائم جزئياً. لا مطر. / الصباح	الظهر	المساء	الليل / 10 °C	16 °C	16 °C	12 °C
+   asked: ترتيب ملفين في «⁨سطح المكتب⁩» داخل مجلدات؟ ⁨مستندات (2)⁩ نعم لا | 
+   steps: done رتّب ⁨سطح المكتب⁩1 ث
+
+tidy | رتبلي سطح المكتب (3s)
+  رتبت ملفين من «سطح المكتب» في مجلدات: مستندات (2). يمكنك التراجع عن هذا في الإعدادات.
+   steps: done فتح ⁨invoice 2041.txt⁩
+
+last | افتح آخر ملف نزلته (1s)
+  فتحت لك invoice 2041.txt.
+   [app] make_file "| الفاكهة | السعر (JOD) |\n|---|---|\n| تفاح | [السعر] |\n| موز | [السعر] |\n| برتقال | [السعر] |\n| مانجو | [السعر] |\n| عنب | [السعر] |"
+   steps: ai قرأ سؤالك13 ث > done جهّز ⁨Fruits prices.xlsx⁩
+
+excel | اعمل ملف اكسل فيه 5 فواكه وأسعارها (14s)
+  الملف جاهز: ⁨Fruits prices.xlsx⁩. لا أعرف الأسعار، فتركت مكانها فارغاً. قل لي إن أردت تغيير شيء فيه.
+   steps: done فتح ⁨Downloads⁩2 ث
+
+folder | افتح مجلد التنزيلات (3s)
+  فتحت لك مجلد التنزيلات.
+   steps: done ينطفئ الكمبيوتر اليوم الساعة 3:47 مساءً
+
+off | سكر الكمبيوتر بعد ساعة (1s)
+  سأطفئ الكمبيوتر اليوم الساعة 3:47 مساءً. سأسألك قبلها بدقيقة.
+   steps: done أغلق ⁨Notepad⁩
+
+closenote | سكر المفكرة (1s)
+  أغلقت ⁨Notepad⁩.
+   steps: done نقل ⁨Google Chrome⁩ إلى اليسار
+
+left | حط كروم على يسار الشاشة (1s)
+  وضعت ⁨Google Chrome⁩ على اليسار.
+   [app] front job Shop - Google Chrome edit Search the shop e Hotels | 127.0.O.1:8123/shop | Continue where you left off: Chrome can restore your tabs... Settings.
+   steps: done كتب في «⁨Search the shop⁩»: حذاء أحمر
+
+fill | دور على حذاء أحمر بهاي الصفحة (3s)
+  بحثت عن «⁨حذاء أحمر⁩» في هذه الصفحة.
+   [app] front job Garden game - Google Chrome seen Start game 0 127.0.O.1:8123/game | Continue where you left off: Chrome can restore your tabs... Settings. | Garden g | Start game | High scores | Options
+   steps: done ضغط «⁨Start game⁩»
+
+game | اضغط Start game (3s)
+  ضغطت «⁨Start game⁩».
+   steps: ai فكّر جيداً14 ث > ai قرأ سؤالك2 ث > done قرأ النافذة > ai فكّر في الخطوة التالية2 ث > ai كتب الجواب6 ث
+
+look | شو في على الشاشة؟ (25s)
+  شو في على الشاشة؟ الشاشة فيها متصفح جوجل كروم، وفيها عدة تبويبات، وأهمها تبويب عن "Hotels in Aqaba | Agent Desk - Memory usage" وتبويب عن فيديو على يوتيوب.
+   steps: done حفظ ⁨اجتماع.⁦txt⁩⁩
+
+save | افتح المفكرة واكتب: اجتماع يوم الأحد، واحفظها على سطح المكتب باسم اجتماع (2s)
+  حفظت «⁨اجتماع.txt⁩» في «⁨سطح المكتب⁩» وفتحته في المفكرة.
+Desktop: اجتماع.txt | مستندات | مستندات\list.csv | مستندات\notes about umrah.txt
+Documents: Fruits prices.xlsx | My Music | My Pictures | My Videos | Visual Studio 18 | Visual Studio 18\Code Snippets | Visual Studio 18\Code Snippets\JavaScript | Visual Studio 18\Code Snippets\Python | Visual Studio 18\Code Snippets\SQL_SSDT | Visual Studio 18\Code Snippets\TypeScript | Visual Studio 18\Code Snippets\Visual Basic | Visual Studio 18\Code Snippets\Visual C# | Visual Studio 18\Code Snippets\Visual C++ | Visual Studio 18\Code Snippets\Visual Web Developer | Visual Studio 18\Code Snippets\XAML | Visual Studio 18\Code Snippets\XML | Visual Studio 18\Templates | Visual Studio 18\Templates\ItemTemplates | Visual Studio 18\Templates\ProjectTemplates | فاتورة أحمد.pdf
+Downloads: invoice 2041.txt
+Pictures: cake - مربعة.jpg | cake 2.jpg | cake.jpg | صورة الشاشة 2026-12-26 14-46-19.png
+
+windows at the end: [["notepad.exe","اجتماع.txt - Notepad"],["electron.exe","نشمي"],["chrome.exe","Pressed Start game - Google Chrome"],["explorer.exe","Downloads - File Explorer"],["notepad.exe","*Untitled - Notepad"],["systempropertiesperformance.exe","System Properties"],["windowsterminal.exe","Default"]]
+   [app] Debugger ending on ws://127.0.0.1:62479/0a258895-6c51-437b-8770-176330820c08
+For help, see: https://nodejs.org/learn/getting-started/debugging
