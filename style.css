@@ -442,6 +442,8 @@ nav .btn {
 .row[data-job='accounts'] { --c: var(--c-accounts); }
 .row[data-job='debts'] { --c: var(--c-debts); }
 .row[data-job='travel'] { --c: var(--c-office); }
+.row[data-job='price'] { --c: #17804E; }
+.row[data-job='tax'] { --c: #8A3B2E; }
 .row[data-job='biz'] { --c: var(--c-biz); }
 .row[data-job='memory'] { --c: var(--c-memory); }
 /* the floor of old tiles under the first screen; a new one every day */
