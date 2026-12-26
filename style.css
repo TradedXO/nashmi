@@ -70,7 +70,7 @@
   --c-made: #cb3a28;
   --c-web: #0b737b;
   --c-accounts: #2657c9;
-  --c-debts: #0b737b;
+  --c-debts: #0b737b; --c-office: #5C6B0F;
   --c-biz: #a8560b;
   --c-memory: #b82a66;
   --sand: #fff1d2;
@@ -441,6 +441,7 @@ nav .btn {
 .row[data-job='web'] { --c: var(--c-web); }
 .row[data-job='accounts'] { --c: var(--c-accounts); }
 .row[data-job='debts'] { --c: var(--c-debts); }
+.row[data-job='travel'] { --c: var(--c-office); }
 .row[data-job='biz'] { --c: var(--c-biz); }
 .row[data-job='memory'] { --c: var(--c-memory); }
 /* the floor of old tiles under the first screen; a new one every day */
