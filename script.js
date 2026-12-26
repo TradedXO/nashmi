@@ -171,3 +171,48 @@ if (still) {
 
 // the photo before and after
 for (const d of document.querySelectorAll('.duo')) d.querySelector('input').addEventListener('input', (e) => d.style.setProperty('--at', e.target.value + '%'));
+
+// ---- the floor: old Jordanian tiles from the shapes of the mark, one set for each day (same as the app)
+// Each tile turns when the pointer goes over it, and stays turned.
+const NS = 'http://www.w3.org/2000/svg';
+const node = (tag, at = {}, kids = []) => {
+  const e = document.createElementNS(NS, tag);
+  for (const k in at) e.setAttribute(k, at[k]);
+  kids.forEach((c) => e.append(c));
+  return e;
+};
+const Qr = (r, corner) => (corner ? `M48 48V${48 - r}A${r} ${r} 0 0 0 ${48 - r} 48Z` : `M0 0H${r}A${r} ${r} 0 0 1 0 ${r}Z`);
+const LEAF = 'M0 0C30 0 48 18 48 48C18 48 0 30 0 0Z', THIN = 'M9 9C26 10 38 22 39 39C22 38 10 26 9 9Z';
+const PIECES = [
+  ([a, b, c, d]) => [[a], [b, Qr(46)], [a, Qr(33)], [c, Qr(20)], [d, Qr(17, 1)]],
+  ([a, b, c, d]) => [[a], [b, LEAF], [c, THIN], [d, Qr(11)], [d, Qr(9, 1)]],
+  ([a, b, c, d]) => [[a], [c, Qr(40)], [b, Qr(27)], [d, null, [36, 36, 6.5]], [a, null, [11, 11, 4.5]]],
+  ([a, b, c, d]) => [[b], [a, Qr(48)], [c, LEAF], [d, null, [24, 24, 6]]],
+];
+const INK = '#1b1613', SAND = '#fff1d2', GOLD = '#f5b32b', RED = '#d93a2b', SEA = '#12848c', BLUE = '#2456b8', OLIVE = '#5f7a2c', ROSE = '#efa08c';
+const DAYS = [
+  [[0, [SAND, RED, GOLD, INK]], [1, [SAND, SEA, GOLD, RED]]], [[1, [GOLD, INK, SAND, RED]], [2, [SAND, RED, INK, GOLD]]], [[3, [SAND, BLUE, GOLD, RED]], [0, [SAND, BLUE, RED, GOLD]]],
+  [[2, [SAND, OLIVE, INK, RED]], [1, [SAND, RED, ROSE, GOLD]]], [[0, [GOLD, SEA, SAND, RED]], [3, [SAND, SEA, RED, GOLD]]], [[1, [SAND, BLUE, ROSE, RED]], [0, [SAND, INK, GOLD, RED]]], [[3, [GOLD, RED, SAND, INK]], [2, [SAND, INK, SEA, GOLD]]],
+];
+const TURN = [180, 270, 90, 0];
+const piece = ([fill, d, dot]) =>
+  dot ? node('circle', { cx: dot[0], cy: dot[1], r: dot[2], fill }) : d ? node('path', { d, fill }) : node('rect', { width: 48.4, height: 48.4, fill });
+const floorEl = $('floor');
+if (floorEl) {
+  const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5) % DAYS.length;
+  const cols = 72, rows = 4, set = DAYS[day];
+  const svg = node('svg', { viewBox: `0 0 ${cols * 48} ${rows * 48}`, preserveAspectRatio: 'xMinYMin slice' });
+  for (let y = 0; y < rows; y++)
+    for (let x = 0; x < cols; x++) {
+      const [n, colours] = set[((x >> 1) + (y >> 1)) % 2];
+      let deg = TURN[(x & 1) + 2 * (y & 1)];
+      const g = node('g', {}, PIECES[n](colours).map(piece));
+      g.style.transform = `rotate(${deg}deg)`;
+      g.addEventListener('pointerenter', () => {
+        deg += 90;
+        g.style.transform = `rotate(${deg}deg)`;
+      });
+      svg.append(node('g', { transform: `translate(${x * 48} ${y * 48})` }, [g]));
+    }
+  floorEl.append(svg);
+}

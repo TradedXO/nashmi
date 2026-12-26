@@ -55,17 +55,25 @@
   font-display: swap;
 }
 :root {
-  --black: #0c0b09;
-  --coal: #191712;
-  --edge: #322d23;
-  --ink: #1b1b1a;
+  --black: #14110a;
+  --coal: #1d1a12;
+  --edge: #352f22;
+  --ink: #14110a;
   --muted: #64625c;
-  --dim: #b8b2a4;
+  --dim: #bdb6a6;
   --line: #e6dfcf;
   --ivory: #f7f4ee;
-  --gold: #c9a24a;
-  --gold-2: #e3c27a;
+  --gold: #f5b731;
+  --gold-2: #f5b731;
   --gold-deep: #80611a;
+  --c-wa: #17804e;
+  --c-made: #cb3a28;
+  --c-web: #0b737b;
+  --c-accounts: #2657c9;
+  --c-debts: #0b737b;
+  --c-biz: #a8560b;
+  --c-memory: #b82a66;
+  --sand: #fff1d2;
   --sh: 0 1px 2px rgba(20, 16, 8, 0.06), 0 26px 60px -28px rgba(20, 16, 8, 0.4);
 }
 *,
@@ -155,10 +163,10 @@ button {
 }
 .gold {
   background: var(--gold-2);
-  color: #171206;
+  color: #14110a;
 }
 .gold:hover {
-  background: #f0d48e;
+  background: #ffd25c;
 }
 h1 {
   font-weight: 800;
@@ -190,7 +198,7 @@ nav {
   position: sticky;
   top: 0;
   z-index: 9;
-  background: rgba(12, 11, 9, 0.94);
+  background: rgba(20, 17, 10, 0.94);
   color: #fff;
   border-bottom: 1px solid #26221a;
 }
@@ -417,6 +425,39 @@ nav .btn {
   grid-template-columns: 1fr 1.08fr;
   gap: clamp(40px, 7vw, 112px);
   align-items: center;
+}
+/* each job has its colour: a bar above its title, as in the app */
+.row[data-job] h2::before {
+  content: '';
+  display: block;
+  width: 46px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--c);
+  margin-bottom: 16px;
+}
+.row[data-job='wa'] { --c: var(--c-wa); }
+.row[data-job='made'] { --c: var(--c-made); }
+.row[data-job='web'] { --c: var(--c-web); }
+.row[data-job='accounts'] { --c: var(--c-accounts); }
+.row[data-job='debts'] { --c: var(--c-debts); }
+.row[data-job='biz'] { --c: var(--c-biz); }
+.row[data-job='memory'] { --c: var(--c-memory); }
+/* the floor of old tiles under the first screen; a new one every day */
+.floor {
+  height: clamp(96px, 16vw, 168px);
+  overflow: hidden;
+  background: var(--sand);
+  border-bottom: 1px solid #2b2619;
+}
+.floor svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.floor g > g {
+  transform-origin: 24px 24px;
+  transition: transform 0.35s cubic-bezier(0.3, 0.8, 0.3, 1);
 }
 .row:nth-child(even) > :first-child {
   order: 2;
@@ -1224,3 +1265,10 @@ footer .in {
 .day ul { list-style: none; margin: 0; padding: 0; } .day li { display: flex; justify-content: space-between; gap: 14px; padding: 11px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; } .day .free { opacity: .55; } .day .sum { font-weight: 700; }
 @media (max-width: 760px) { .ba figure { inset-inline-end: 0; width: 44%; } .day { gap: 12px; } .day .paper { padding: 16px; } }
 .duo::before { content: ''; position: absolute; z-index: 1; left: var(--at); top: 50%; width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314120e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center / 22px no-repeat; box-shadow: 0 3px 12px rgba(0, 0, 0, .35); pointer-events: none; }
+
+/* the program itself, standing on the tiles */
+main { background: var(--ivory); }
+.real { margin-top: -92px; margin-bottom: 0; position: relative; }
+.real img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid rgba(20, 16, 8, .16); box-shadow: 0 30px 70px -28px rgba(20, 16, 8, .55); }
+html[lang='ar'] .real [data-en], html[lang='en'] .real [data-ar] { display: none; }
+@media (max-width: 760px) { .real { margin-top: -46px; } .real img { width: 100%; height: 62vw; object-fit: cover; object-position: top right; border-radius: 12px; } html[lang='en'] .real img { object-position: top left; } }
