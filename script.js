@@ -168,3 +168,6 @@ if (still) {
     },
     { threshold: 0.25 },
   ).observe(demo);
+
+// the photo before and after
+for (const d of document.querySelectorAll('.duo')) d.querySelector('input').addEventListener('input', (e) => d.style.setProperty('--at', e.target.value + '%'));

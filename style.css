@@ -1206,3 +1206,21 @@ footer .in {
     scroll-behavior: auto;
   }
 }
+
+/* before and after: the line follows the finger */
+.ba { position: relative; padding-bottom: 72px; }
+.duo { position: relative; border-radius: 20px; overflow: hidden; box-shadow: var(--sh); direction: ltr; aspect-ratio: 4 / 3; }
+.duo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.duo .was { clip-path: inset(0 calc(100% - var(--at)) 0 0); }
+.duo::after { content: ''; position: absolute; inset-block: 0; left: calc(var(--at) - 1.5px); width: 3px; background: #fff; pointer-events: none; }
+.duo b { position: absolute; top: 16px; padding: 5px 13px; border-radius: 99px; background: rgba(20, 18, 14, .62); color: #fff; font-size: 14px; font-weight: 500; pointer-events: none; }
+.duo .l { left: 16px; } .duo .r { right: 16px; }
+.duo input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.duo:focus-within { outline: 3px solid #b8862b; outline-offset: 4px; }
+.ba figure { position: absolute; inset-inline-end: -14px; bottom: 0; margin: 0; width: 38%; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 10px 10px 12px; box-shadow: var(--sh); }
+.ba figure img { display: block; width: 100%; height: auto; border-radius: 8px; } .ba figcaption { padding: 8px 4px 0; font-size: 14px; }
+.day { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; } .day .paper:last-child { margin-top: 56px; }
+.day .paper { padding: 22px 24px; } .day small { display: block; margin-bottom: 10px; font-weight: 700; font-size: 16px; }
+.day ul { list-style: none; margin: 0; padding: 0; } .day li { display: flex; justify-content: space-between; gap: 14px; padding: 11px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; } .day .free { opacity: .55; } .day .sum { font-weight: 700; }
+@media (max-width: 760px) { .ba figure { inset-inline-end: 0; width: 44%; } .day { gap: 12px; } .day .paper { padding: 16px; } }
+.duo::before { content: ''; position: absolute; z-index: 1; left: var(--at); top: 50%; width: 38px; height: 38px; margin: -19px 0 0 -19px; border-radius: 50%; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314120e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 7l-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center / 22px no-repeat; box-shadow: 0 3px 12px rgba(0, 0, 0, .35); pointer-events: none; }
