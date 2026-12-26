@@ -1,0 +1,22 @@
+
+7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+
+Scanning the drive for archives:
+1 file, 151152957 bytes (145 MiB)
+
+Extracting archive: setup.exe
+--
+Path = setup.exe
+Type = Nsis
+Physical Size = 151152957
+Method = LZMA:26
+Solid = +
+Headers Size = 44554
+Embedded Stub Size = 125952
+SubType = NSIS-3 Unicode
+
+Everything is Ok
+
+Files: 76
+Size:       506461129
+Compressed: 151152957

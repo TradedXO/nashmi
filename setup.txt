@@ -1,0 +1,23 @@
+installed: C:\Users\runneradmin\AppData\Local/Programs/Nashmi/Nashmi.exe
+Nashmi.exe                    5964 Console                    2    139,364 K
+Nashmi.exe                   11008 Console                    2     48,860 K
+Nashmi.exe                    1284 Console                    2     72,964 K
+Nashmi.exe                    5764 Console                    2    101,156 K
+
+Name                 MainWindowTitle                                       
+----                 ---------------                                       
+ApplicationFrameHost Settings                                              
+msedge               WhatsApp and 1 more page - Profile 1 - Microsoft​ Edge
+mspaint              Untitled - Paint                                      
+Nashmi               Nashmi                                                
+notepad              invoice 2041.txt - Notepad                            
+notepad              *Untitled - Notepad                                   
+notepad              meeting.txt - Notepad                                 
+win32calc            Calculator                                            
+WindowsTerminal      Default                                               
+
+
+SUCCESS: The process with PID 11008 (child process of PID 5964) has been terminated.
+SUCCESS: The process with PID 1284 (child process of PID 5964) has been terminated.
+SUCCESS: The process with PID 5764 (child process of PID 5964) has been terminated.
+SUCCESS: The process with PID 5964 (child process of PID 11228) has been terminated.
