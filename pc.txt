@@ -1,0 +1,32 @@
+v22.24.0
+
+Microsoft Windows [Version 10.0.26100.34034]
+
+
+Caption     : Microsoft Windows Server 2025 Datacenter
+BuildNumber : 26100
+
+
+
+
+Name                        
+----                        
+Language.OCR~~~en-US~0.0.1.0
+                            
+
+
+
+Name                          AppID                                                                              
+----                          -----                                                                              
+Calculator                    {1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\win32calc.exe                               
+Git Release Notes             {6D809377-6AF0-444B-8957-A3773F02200E}\Git\ReleaseNotes.html                       
+Google Chrome                 Chrome                                                                             
+Installation notes            file://C:\Program Files\PostgreSQL\17/doc/installation-notes.html                  
+Microsoft Edge                MSEdge                                                                             
+Notepad                       {1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\notepad.exe                                 
+PostgreSQL release notes      file://C:\Program Files\PostgreSQL\17/doc/src/sgml/html/release.html               
+Settings                      windows.immersivecontrolpanel_cw5n1h2txyewy!microsoft.windows.immersivecontrolpanel
+Strawberry Perl Release Notes C:\Strawberry\win32\Strawberry Perl Release Notes.url                              
+WSL Settings                  {6D809377-6AF0-444B-8957-A3773F02200E}\WSL\wslsettings\wslsettings.exe             
+
+

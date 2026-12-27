@@ -1,0 +1,18 @@
+installed: C:\Users\runneradmin\AppData\Local/Programs/Nashmi/Nashmi.exe
+Nashmi.exe                    4564 Console                    2    146,736 K
+Nashmi.exe                    9048 Console                    2     72,580 K
+Nashmi.exe                    6800 Console                    2     49,580 K
+Nashmi.exe                    8768 Console                    2    101,856 K
+
+Name            MainWindowTitle                                              
+----            ---------------                                              
+chrome          Inbox | Desk360 - Google Chrome                              
+Nashmi          Nashmi                                                       
+notepad         *Untitled - Notepad                                          
+WindowsTerminal C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
+
+
+SUCCESS: The process with PID 9048 (child process of PID 4564) has been terminated.
+SUCCESS: The process with PID 6800 (child process of PID 4564) has been terminated.
+SUCCESS: The process with PID 8768 (child process of PID 4564) has been terminated.
+SUCCESS: The process with PID 4564 (child process of PID 3592) has been terminated.

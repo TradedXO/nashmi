@@ -1,0 +1,46 @@
+windows 10.0.26100 Windows Server 2025 Datacenter cores 4 memory 16.0
+   chrome is Chrome
+   asked: Answer to this customer How much is the cheesecake? I need 4 Put it into the chat No These words are mine, the other side is the customer | The cheesecake is 3 JOD each, so four cheesecakes will be 12 JOD. We are open until 23:00 today.
+   *** THE DESK PAGE GOT: /desk The cheesecake is 3 JOD each, so four cheesecakes will be 12 JOD. We are open until 23:00 today.
+   steps: done Read the chat on the page14 s
+
+inbox | reply to this chat (15s)
+  The answer stands in the chat. Read it once more and press Send there.
+   [app] make_file "# Invoice\n\nTo: Ahmad\n\nDate: 27/12/2026\n\n| Item | Quantity | Price | Total |\n|---|---|---|---|\n| Latte | 2 | 2.75 JOD | 5.50 JOD |\n| **Total** | | | **5.50 JOD** |\n"
+   [app] notepad {"text":"Typed it.\nWindow: \"*Untitled - Notepad\" (Notepad). As before, with these changes:\n1 document \"Text Editor\" = \"call ahmad\" (cursor here)\n  Ln 1, Col 11 100% Windows (CRLF) UTF-8","note":"typed \"call ahmad\"","stop":true} {
+  hwnd: '197238',
+  title: '*Untitled - Notepad',
+  app: 'notepad.exe',
+  name: 'Notepad',
+  pid: 8984,
+  x: 163,
+  y: 156,
+  w: 754,
+  h: 512,
+  front: true,
+  min: false
+}
+   steps: done Made ⁨Invoice Ahmad.pdf⁩ > done Reminder tomorrow, Monday, at 10:00 AM: ⁨send the invoice for Ahmad⁩ > done Typed: call ahmad2 s
+
+jobs | make an invoice for ahmad: 2 lattes at 2.75, then remind me tomorrow at 10 to send it, open notepad and write call ahmad (3s)
+  ⁨Invoice Ahmad.pdf⁩ is ready. The total is 5.50 JOD. / I will remind you tomorrow, Monday, at 10:00 AM: "⁨send the invoice for Ahmad⁩". Nashmi now stays next to the clock so that it can remind you, also when its window is closed. / I wrote it in Notepad.
+
+low | im tired of this shop man nothing works (4s)
+  That sounds hard because you are feeling tired and frustrated with the shop. What was the worst part of today for you?
+
+sum | i bought 40 boxes at 3.5 each, sold 32 at 6 and threw away 8. did i make money? (1s)
+  Yes, you made 52 JOD. / Paid: 40 × 3.5 = 140 / Came in: 32 × 6 = 192 / Left: 192 − 140 = 52 / The 8 that did not sell cost you 28 JOD. That is already in it.
+
+advice | my shop sells less every month, what should i do? (8s)
+  Look, I remember you're tired of the shop not working. That usually means we need to check what's actually selling. / Here is what you can do this week: / Check your sales receipts from the last month to see which items sold the most. / Ask every customer who buys something to tell you what they liked best about the Coffee Corner. / Try offering a small discount on the item that sold the least last month. / The question that will change my advice is: What is the one thing you sell that you think people really need?
+
+sum | how much is 15% of 340? (1s)
+  15% of 340 = 51
+Desktop: list.csv | notes about umrah.txt
+Documents: Invoice Ahmad.pdf | My Music | My Pictures | My Videos | Visual Studio 18 | Visual Studio 18\Code Snippets | Visual Studio 18\Code Snippets\JavaScript | Visual Studio 18\Code Snippets\Python | Visual Studio 18\Code Snippets\SQL_SSDT | Visual Studio 18\Code Snippets\TypeScript | Visual Studio 18\Code Snippets\Visual Basic | Visual Studio 18\Code Snippets\Visual C# | Visual Studio 18\Code Snippets\Visual C++ | Visual Studio 18\Code Snippets\Visual Web Developer | Visual Studio 18\Code Snippets\XAML | Visual Studio 18\Code Snippets\XML | Visual Studio 18\Templates | Visual Studio 18\Templates\ItemTemplates | Visual Studio 18\Templates\ProjectTemplates
+Downloads: invoice 2041.txt
+Pictures: cake 2.jpg | cake.jpg
+
+windows at the end: [["electron.exe","Nashmi"],["notepad.exe","*Untitled - Notepad"],["chrome.exe","Inbox | Desk360 - Google Chrome"],["windowsterminal.exe","C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agen"],["systempropertiesperformance.exe","System Properties"]]
+   [app] Debugger ending on ws://127.0.0.1:65170/33330ff3-0c99-47d9-9c79-921107b8703a
+For help, see: https://nodejs.org/learn/getting-started/debugging
