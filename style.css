@@ -1276,3 +1276,10 @@ main { background: var(--ivory); }
 .real img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid rgba(20, 16, 8, .16); box-shadow: 0 30px 70px -28px rgba(20, 16, 8, .55); }
 html[lang='ar'] .real [data-en], html[lang='en'] .real [data-ar] { display: none; }
 @media (max-width: 760px) { .real { margin-top: -46px; } .real img { width: 100%; height: 62vw; object-fit: cover; object-position: top right; border-radius: 12px; } html[lang='en'] .real img { object-position: top left; } }
+
+/* what you say, and what it does */
+.said dl { margin: 34px 0 0; border-top: 2px solid var(--ink); }
+.said dl > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 10px 48px; padding: 20px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.said dt { font-weight: 700; font-size: 20px; line-height: 1.45; text-wrap: balance; }
+.said dd { margin: 0; color: var(--muted); line-height: 1.65; max-width: 60ch; }
+@media (max-width: 720px) { .said dl > div { grid-template-columns: 1fr; gap: 6px; padding: 16px 0; } .said dt { font-size: 18px; } }

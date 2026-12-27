@@ -4,18 +4,18 @@ const d = document.documentElement,
 // ---- which AI fits: the same table as in the program
 const AI = {
   light: {
-    ar: ['نيون 3', 'يكتب ويترجم ويفتح البرامج والمواقع وينفذ الأعمال البسيطة.', '3.1 غيغابايت'],
-    en: ['Neon 3', 'Writes, translates, opens programs and websites and does simple jobs.', '3.1 GB'],
+    ar: ['نيون 3', 'يكتب ويترجم ويفتح البرامج والمواقع وينفذ الأعمال البسيطة.', '2.6 غيغابايت'],
+    en: ['Neon 3', 'Writes, translates, opens programs and websites and does simple jobs.', '2.6 GB'],
   },
   medium: {
-    ar: ['فيغا 3', 'للكتابة اليومية والترجمة والملفات والإعلانات.', '6.0 غيغابايت'],
-    en: ['Vega 3', 'For daily writing, translation, files and posters.', '6.0 GB'],
+    ar: ['فيغا 3', 'للكتابة اليومية والترجمة والملفات والإعلانات.', '5.2 غيغابايت'],
+    en: ['Vega 3', 'For daily writing, translation, files and posters.', '5.2 GB'],
   },
   strong: {
     ar: ['أوريون 3', 'معرفته أوسع بكثير وعربيته أفضل.', '12.6 غيغابايت'],
     en: ['Orion 3', 'Knows much more and writes better Arabic.', '12.6 GB'],
   },
-  max: { ar: ['زينيث 3', 'الأقوى من كل النسخ.', '18.1 غيغابايت'], en: ['Zenith 3', 'The strongest of them all.', '18.1 GB'] },
+  max: { ar: ['زينيث 3', 'الأقوى من كل النسخ.', '15.4 غيغابايت'], en: ['Zenith 3', 'The strongest of them all.', '15.4 GB'] },
 };
 const FIT = [
     ['light', 'medium', 'strong'],
