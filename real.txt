@@ -1,0 +1,31 @@
+windows 10.0.26100 Windows Server 2025 Datacenter cores 4 memory 16.0
+   chrome is Chrome
+   asked: الرد على هذا الزبون كم سعر التشيز كيك؟ بدي 4 ضعه في المحادثة لا هذا كلامي أنا، والزبون في الجهة الأخرى | التشيز كيك سعره 3 دينار. اذا بدك 4، بيكون المجموع 12 دينار.
+   *** THE DESK PAGE GOT: /desk التشيز كيك سعره 3 دينار. اذا بدك 4، بيكون المجموع 12 دينار.
+   steps: done قرأ المحادثة في الصفحة32 ث
+
+inbox | رد على هالمحادثة (33s)
+  الرد مكتوب في المحادثة. اقرأه مرة أخرى واضغط إرسال هناك.
+   [app] make_file "# فاتورة\n\nإلى: أحمد\n\nالتاريخ: 27/12/2026\n\n| الصنف | الكمية | السعر | المجموع |\n|---|---|---|---|\n| لاتيه | 2 | 2.75 دينار | 5.50 دينار |\n| **المجموع** | | | **5.50 دينار** |\n"
+   steps: done جهّز ⁨فاتورة أحمد.⁦pdf⁩⁩ > done تذكير غداً الاثنين الساعة 10:00 صباحاً: ⁨أبعتها⁩ > done كتب في الحسابات
+
+jobs | اعمل فاتورة لأحمد: 2 لاتيه ب 2.75 وذكرني بكرا الساعة 10 أبعتها وسجل مبيعات 5.5 (2s)
+  الملف جاهز: ⁨فاتورة أحمد.pdf⁩. المجموع 5.50 دينار. / سأذكرك غداً الاثنين الساعة 10:00 صباحاً: «⁨أبعتها⁩». سيبقى نشمي بجانب الساعة حتى يذكرك، ولو أغلقت نافذته. / سجلت مبيعات: 5.50 دينار. / هذا الشهر: دخل 5.50، مصروف 0، الصافي 5.50 دينار.
+
+low | تعبت من هالمحل والله ما في شي زابط (6s)
+  صعب عليك اليوم، وأنا فاهم تعبك من كلامك. شو أكثر شي تعبك اليوم؟
+
+sum | اشتريت 25 كرتونة ب 4.5 وبعت 20 ب 7 كم ربحت (1s)
+  ربحت 27.5 دينار. / دفعت: 25 × 4.5 = 112.5 / دخل: 20 × 7 = 140 / الباقي: 140 − 112.5 = 27.5 / ما زال عندك 5 للبيع. وما تبيعه منها ربح إضافي.
+   steps: ai قرأ سؤالك1 ث > ai كتب الجواب19 ث
+
+advice | المبيعات نازلة كل شهر شو اعمل (21s)
+  يا صاحبي، المبيعات نازلة؟ لا تشيل هم، هاي شغلة بتحصل. / أول شي، شوف فواتيرك الشهرية. وين عم تروح الفلوس؟ لازم تعرف وين الخسارة بالضبط. / هالأسبوع، اعمل هدول الثلاث شغلات: / راجع قائمة أسعارك، شوف إذا في شي جديد ممكن تزيده. / كلم زباينك القدامى، اسألهم عن رأيهم بالقهوة أو الحلويات. / شوف إذا في شي بـ "Coffee Corner" ممكن تغيره بالديكور لجذب الناس. / شو هو أكبر تحدي عم تواجهه حالياً في المحل؟
+Desktop: list.csv | notes about umrah.txt
+Documents: My Music | My Pictures | My Videos | Visual Studio 18 | Visual Studio 18\Code Snippets | Visual Studio 18\Code Snippets\JavaScript | Visual Studio 18\Code Snippets\Python | Visual Studio 18\Code Snippets\SQL_SSDT | Visual Studio 18\Code Snippets\TypeScript | Visual Studio 18\Code Snippets\Visual Basic | Visual Studio 18\Code Snippets\Visual C# | Visual Studio 18\Code Snippets\Visual C++ | Visual Studio 18\Code Snippets\Visual Web Developer | Visual Studio 18\Code Snippets\XAML | Visual Studio 18\Code Snippets\XML | Visual Studio 18\Templates | Visual Studio 18\Templates\ItemTemplates | Visual Studio 18\Templates\ProjectTemplates | فاتورة أحمد.pdf
+Downloads: invoice 2041.txt
+Pictures: cake 2.jpg | cake.jpg
+
+windows at the end: [["electron.exe","نشمي"],["chrome.exe","المحادثات | Desk360 - Google Chrome"],["systempropertiesperformance.exe","System Properties"],["windowsterminal.exe","Default"]]
+   [app] Debugger ending on ws://127.0.0.1:56681/4a82e8a8-688a-46a1-8a01-9d3b6669fca7
+For help, see: https://nodejs.org/learn/getting-started/debugging

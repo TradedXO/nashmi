@@ -1,0 +1,9 @@
+windows 10.0.26100 Windows Server 2025 Datacenter cores 4 memory 16.0
+Desktop: list.csv | notes about umrah.txt
+Documents: My Music | My Pictures | My Videos | Visual Studio 18 | Visual Studio 18\Code Snippets | Visual Studio 18\Code Snippets\JavaScript | Visual Studio 18\Code Snippets\Python | Visual Studio 18\Code Snippets\SQL_SSDT | Visual Studio 18\Code Snippets\TypeScript | Visual Studio 18\Code Snippets\Visual Basic | Visual Studio 18\Code Snippets\Visual C# | Visual Studio 18\Code Snippets\Visual C++ | Visual Studio 18\Code Snippets\Visual Web Developer | Visual Studio 18\Code Snippets\XAML | Visual Studio 18\Code Snippets\XML | Visual Studio 18\Templates | Visual Studio 18\Templates\ItemTemplates | Visual Studio 18\Templates\ProjectTemplates | فاتورة أحمد.pdf
+Downloads: invoice 2041.txt
+Pictures: cake 2.jpg | cake.jpg
+
+windows at the end: [["electron.exe","Nashmi"],["chrome.exe","المحادثات | Desk360 - Google Chrome"],["systempropertiesperformance.exe","System Properties"],["windowsterminal.exe","Default"]]
+   [app] Debugger ending on ws://127.0.0.1:55234/b1d54055-cff0-42c5-8b66-61d59875eb57
+For help, see: https://nodejs.org/learn/getting-started/debugging
