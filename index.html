@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>نشمي | اكتب طلبك، ونشمي يجهّزه</title>
-<meta name="description" content="نشمي ذكاء اصطناعي لمحلك يعمل على جهازك أنت: إعلانات وفيديوهات بشعارك وأسعارك، وردود على الزبائن، وملفات وورد وإكسل. أول 7 أيام مجاناً.">
+<meta name="description" content="نشمي ذكاء اصطناعي لمحلك يعمل على جهازك أنت: إعلانات وفيديوهات بشعارك وأسعارك، وردود على الزبائن، وملفات وورد وإكسل. مجاني وكل شيء فيه.">
 <meta property="og:title" content="نشمي | اكتب طلبك، ونشمي يجهّزه">
-<meta property="og:description" content="ذكاء اصطناعي لمحلك يعمل على جهازك أنت. أول 7 أيام مجاناً.">
+<meta property="og:description" content="ذكاء اصطناعي لمحلك يعمل على جهازك أنت. مجاني وكل شيء فيه.">
 <meta property="og:image" content="https://tradedxo.github.io/nashmi/a/share.jpg?12">
 <meta name="theme-color" content="#F8F7F4">
 <link rel="icon" href="a/icon.png?9">
-<link rel="stylesheet" href="style.css?15">
+<link rel="stylesheet" href="style.css?16">
 <script>{ let l = new URLSearchParams(location.search).get('lang'); try { l = l || localStorage.nashmiLang; } catch {} if (l === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; } }</script>
-<script src="script.js?6" defer></script>
+<script src="script.js?7" defer></script>
 </head>
 <body>
 <nav><div class="w">
   <a class="logo" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21.6" cy="9.2" r="5.4" fill="#F5B32B"/><path d="M39 8.4v13.8a15.5 15.5 0 0 1-31 0v-2.4" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"/></svg><b><span data-ar>نشمي</span><span data-en>Nashmi</span></b></a>
   <a href="#do"><span data-ar>ماذا يعمل</span><span data-en>What it does</span></a>
   <a href="#fit"><span data-ar>هل يناسب جهازك</span><span data-en>Your PC</span></a>
-  <a href="#key"><span data-ar>الأسعار</span><span data-en>Prices</span></a>
+  <a href="#free"><span data-ar>مجاني</span><span data-en>It is free</span></a>
   <button type="button" id="lang"><span data-ar lang="en">English</span><span data-en lang="ar">العربية</span></button>
   <a class="btn gold pc" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>حمّل نشمي</span><span data-en>Download</span></a>
 </div></nav>
@@ -30,7 +30,7 @@
     <p><span data-ar>ذكاء اصطناعي لمحلك يعمل على جهازك أنت: إعلانات وفيديوهات قصيرة بشعارك وأسعارك، وردود على الزبائن، وملفات وورد وإكسل.</span><span data-en>An AI for your shop that works on your own PC: posters and short videos with your logo and prices, replies to customers, Word and Excel files.</span></p>
     <div class="get">
       <a class="btn gold pc" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>حمّل نشمي</span><span data-en>Download Nashmi</span></a><a class="btn gold phone share" href="#"><span data-ar>أرسل الرابط إلى نفسك</span><span data-en>Send yourself the link</span></a>
-      <small class="pc"><span data-ar>مجاني، وبرو من 10 دنانير بالشهر.<br>لويندوز 10 و 11، حجم الملف 152 ميغابايت.</span><span data-en>Free, and Pro from 10 JOD a month.<br>For Windows 10 and 11, 152 MB.</span></small>
+      <small class="pc"><span data-ar>مجاني، وكل شيء فيه.<br>لويندوز 10 و 11، حجم الملف 152 ميغابايت.</span><span data-en>Free, with everything in it.<br>For Windows 10 and 11, 152 MB.</span></small>
       <small class="phone"><span data-ar>نشمي يعمل على كمبيوتر ويندوز، فافتح الرابط من هناك.</span><span data-en>Nashmi runs on a Windows PC, so open the link there.</span></small>
     </div>
   </div>
@@ -95,56 +95,29 @@
   <div class="best" aria-live="polite"><small><span data-ar>الأنسب لجهازك</span><span data-en>The best one for your PC</span></small><h3 id="ai"></h3><p id="aiText"></p><dl><dt><span data-ar>التنزيل</span><span data-en>Download</span></dt><dd id="aiSize"></dd><dt><span data-ar>السرعة</span><span data-en>Speed</span></dt><dd id="aiSpeed"></dd><dt><span data-ar>للصور والإعلانات</span><span data-en>For photos and posters</span></dt><dd><span data-ar>6.2 غيغابايت إضافية</span><span data-en>6.2 GB more</span></dd></dl></div>
 </div></section>
 
-<section class="key" id="key"><div class="w">
-  <h2><span data-ar>ابدأ مجاناً، وادفع عندما يحتاج محلك أكثر</span><span data-en>Start free. Pay when your shop needs more</span></h2>
-  <p class="lead"><span data-ar>لا يُسحب منك شيء وحده: تدفع، فيصلك مفتاح تلصقه في نشمي.</span><span data-en>Nothing is charged by itself: you pay, and you get a key that you paste into Nashmi.</span></p>
-  <div class="plans">
-    <article class="plan">
-      <svg viewBox="0 -4 48 46" aria-hidden="true"><path d="M39 8.4v13.8a15.5 15.5 0 0 1-31 0v-2.4"/></svg>
-      <h3><span data-ar>مجاني</span><span data-en>Free</span></h3>
-      <p><span data-ar>جرّب نشمي</span><span data-en>Try Nashmi</span></p>
-      <strong>0<i><span data-ar>دنانير</span><span data-en>JOD</span></i></strong>
-      <small><span data-ar>مجاني للجميع</span><span data-en>Free for everyone</span></small>
-      <div class="go"><a class="btn white pc" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>جرّب نشمي</span><span data-en>Try Nashmi</span></a><a class="btn white phone share" href="#"><span data-ar>أرسل الرابط إلى نفسك</span><span data-en>Send yourself the link</span></a></div>
-      <ul><li><span data-ar>نيون 3، ذكاء يعمل على كل جهاز</span><span data-en>Neon 3, the AI for every PC</span></li><li><span data-ar><b>بدون حد يومي</b></span><span data-en><b>No daily limit</b></span></li><li><span data-ar>محادثة وكتابة وترجمة، والأجوبة القصيرة أسرع بكثير</span><span data-en>Chat, writing and translation, with much quicker short answers</span></li><li><span data-ar>يفتح البرامج والمواقع، ويشغّل الفيديو، ويذكّرك</span><span data-en>Opens programs and websites, plays videos, reminds you</span></li><li><span data-ar>يقرأ ملفات وورد وإكسل و PDF وينشئها، ويفتح ملفات ZIP</span><span data-en>Reads and makes Word, Excel and PDF files, and opens ZIP files</span></li><li><span data-ar>يحسّن صورك: إضاءة ومقاس وخلفية بيضاء</span><span data-en>Improves your photos: light, size, white background</span></li><li><span data-ar>إعلان واحد في الأسبوع، وعليه «صُنع بـ نشمي»</span><span data-en>One poster a week, with “Made with Nashmi” on it</span></li><li><span data-ar>أول <b>7 أيام من برو</b> هدية</span><span data-en><b>7 days of Pro</b> to start with</span></li></ul>
-    </article>
-    <article class="plan top">
-      <svg viewBox="0 -4 48 46" aria-hidden="true"><circle cx="21.6" cy="9.2" r="5.4"/><path d="M39 8.4v13.8a15.5 15.5 0 0 1-31 0v-2.4"/></svg>
-      <h3><span data-ar>برو</span><span data-en>Pro</span></h3>
-      <p><span data-ar>لمحلك</span><span data-en>For your shop</span></p>
-      <strong>10<i><span data-ar>دنانير</span><span data-en>JOD</span></i></strong>
-      <small><span data-ar>بالشهر مع الاشتراك السنوي (120 ديناراً تُدفع مقدماً). أو 12 ديناراً إذا دفعت كل شهر.</span><span data-en>Per month with the yearly plan (120 JOD billed up front). 12 JOD if billed monthly.</span></small>
-      <div class="go"><a class="btn white pc" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>جرّب نشمي</span><span data-en>Try Nashmi</span></a><a class="btn white phone share" href="#"><span data-ar>أرسل الرابط إلى نفسك</span><span data-en>Send yourself the link</span></a></div>
-      <ul><li class="all"><span data-ar>كل ما في المجاني، ومعه:</span><span data-en>Everything in Free, plus:</span></li><li><span data-ar><b>فيغا 3 وأوريون 4</b>، ذكاء أفضل بكثير</span><span data-en><b>Vega 3 and Orion 4</b>, much better AIs</span></li><li><span data-ar>يرد على زبائنك على واتساب من أسعارك</span><span data-en>Answers your customers on WhatsApp from your prices</span></li><li><span data-ar>إعلانات وصور قدر ما تريد، بتصاميم جديدة وشعارك، وبدون اسمنا</span><span data-en>As many posters and photos as you like, in the new designs, with your logo and without our name</span></li><li><span data-ar>ريلز وفيديوهات من صورك، أو من صور ومقاطع مجانية يجدها نشمي بنفسه، وتنتهي باسمك ورقمك</span><span data-en>Reels and videos from your photos, or from free photos and clips Nashmi finds itself. They end with your name and phone number</span></li><li><span data-ar>ذكاء من الإنترنت بمفاتيحك الخاصة، وأكثر من مفتاح يتناوبون إذا بلغ أحدهم حده</span><span data-en>Online AI with your own keys. Several keys take turns when one reaches its limit</span></li><li><span data-ar>حسابات: دخل ومصروف وربح وتقرير شهري</span><span data-en>Accounts: income, expenses, profit and a monthly report</span></li><li><span data-ar>دفتر ديون ودفتر مواعيد، و«سكر اليوم»</span><span data-en>A debt book, an appointment book, and “close the day”</span></li><li><span data-ar>مهام محفوظة تعمل وحدها في موعدها</span><span data-en>Saved tasks that run by themselves</span></li></ul>
-    </article>
-    <article class="plan">
-      <svg viewBox="0 -4 48 46" aria-hidden="true"><circle cx="15.2" cy="9.6" r="4.7"/><circle cx="28.4" cy="9.6" r="4.7"/><path d="M39 8.4v13.8a15.5 15.5 0 0 1-31 0v-2.4"/></svg>
-      <h3><span data-ar>ماكس</span><span data-en>Max</span></h3>
-      <p><span data-ar>للمكتب كله</span><span data-en>For the whole office</span></p>
-      <strong>70<i><span data-ar>ديناراً</span><span data-en>JOD</span></i></strong>
-      <small><span data-ar>بالشهر</span><span data-en>Per month</span></small>
-      <div class="go"><a class="btn white pc" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>جرّب نشمي</span><span data-en>Try Nashmi</span></a><a class="btn white phone share" href="#"><span data-ar>أرسل الرابط إلى نفسك</span><span data-en>Send yourself the link</span></a></div>
-      <ul><li class="all"><span data-ar>كل ما في برو، ومعه:</span><span data-en>Everything in Pro, plus:</span></li><li><span data-ar><b>5 أجهزة</b> بمفتاح واحد</span><span data-en><b>5 PCs</b> with one key</span></li><li><span data-ar>زينيث 3، أقوى ذكاء لدينا</span><span data-en>Zenith 3, our strongest AI</span></li><li><span data-ar>ملف واحد ينقل أسعارك وشعارك وردودك إلى كل الأجهزة</span><span data-en>One file takes your prices, logo and answers to every PC</span></li></ul>
-    </article>
-    <article class="plan">
-      <svg viewBox="0 -4 48 46" aria-hidden="true"><circle cx="15.2" cy="11.4" r="4.5"/><circle cx="28.4" cy="11.4" r="4.5"/><circle cx="21.8" cy="1.2" r="4.5"/><path d="M39 8.4v13.8a15.5 15.5 0 0 1-31 0v-2.4"/></svg>
-      <h3><span data-ar>ألترا</span><span data-en>Ultra</span></h3>
-      <p><span data-ar>للشركات والفروع</span><span data-en>For companies with branches</span></p>
-      <strong>140<i><span data-ar>ديناراً</span><span data-en>JOD</span></i></strong>
-      <small><span data-ar>بالشهر</span><span data-en>Per month</span></small>
-      <div class="go"><a class="btn white pc" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>جرّب نشمي</span><span data-en>Try Nashmi</span></a><a class="btn white phone share" href="#"><span data-ar>أرسل الرابط إلى نفسك</span><span data-en>Send yourself the link</span></a></div>
-      <ul><li class="all"><span data-ar>كل ما في ماكس، ومعه:</span><span data-en>Everything in Max, plus:</span></li><li><span data-ar><b>10 أجهزة</b> بمفتاح واحد</span><span data-en><b>10 PCs</b> with one key</span></li><li><span data-ar>شعارك واسمك في البرنامج بدل شعارنا</span><span data-en>Your own logo and name in the app instead of ours</span></li></ul>
-    </article>
+<section class="free" id="free"><div class="w">
+  <div class="in">
+    <h2><span data-ar>نشمي مجاني،<br>وكل شيء فيه</span><span data-en>Nashmi is free,<br>with everything in it</span></h2>
+    <p class="lead"><span data-ar>لا مفتاح ولا اشتراك ولا فترة تجريبية. تحمّله وتبدأ.</span><span data-en>No key, no subscription and no trial. You download it and start.</span></p>
+    <p class="go"><a class="btn gold pc" href="https://github.com/TradedXO/nashmi/releases/latest/download/Nashmi-Setup.exe"><span data-ar>حمّل نشمي</span><span data-en>Download Nashmi</span></a><a class="btn gold phone share" href="#"><span data-ar>أرسل الرابط إلى نفسك</span><span data-en>Send yourself the link</span></a></p>
+    <p class="wa"><span><span data-ar>أسئلة؟ واتساب:</span><span data-en>Questions? WhatsApp:</span></span> <a href="https://wa.me/962770149479"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg><bdi dir="ltr">0770149479</bdi></a></p>
   </div>
-  <ol class="how"><li><span><span data-ar>تحمّل نشمي وتبدأ فوراً. أول 7 أيام معك كل ما في برو.</span><span data-en>Download Nashmi and start at once. For the first 7 days you have everything in Pro.</span></span></li><li><span><span data-ar>يعطيك نشمي رمز جهازك. ترسله على واتساب مع اسم الخطة، ونتفق على الدفع.</span><span data-en>Nashmi gives you the code of your PC. Send it on WhatsApp with the name of the plan, and we agree on the payment.</span></span></li><li><span><span data-ar>تلصق المفتاح في نشمي، فيعمل فوراً. محادثاتك تبقى كما هي، حتى لو رجعت إلى المجاني.</span><span data-en>Paste the key into Nashmi. It works at once. Your chats stay, also when you go back to Free.</span></span></li></ol>
-  <p class="wa"><span><span data-ar>للشراء أو لأي سؤال، راسلني على واتساب:</span><span data-en>To buy, or for any question, message me on WhatsApp:</span></span> <a href="https://wa.me/962770149479"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg><bdi dir="ltr">0770149479</bdi></a></p>
+  <dl>
+    <div><dt><span data-ar>الذكاء</span><span data-en>The AIs</span></dt><dd><span data-ar>أربعة أحجام: نيون 3 وفيغا 3 وأوريون 4 وزينيث 3. تختار ما يناسب جهازك، فيعمل عليه بدون حد يومي.</span><span data-en>Four sizes: Neon 3, Vega 3, Orion 4 and Zenith 3. You choose the one that fits your PC. It runs there, with no daily limit.</span></dd></div>
+    <div><dt><span data-ar>الرد على الزبائن</span><span data-en>Answering customers</span></dt><dd><span data-ar>يكتب الرد على واتساب من أسعارك، وأنت تضغط إرسال.</span><span data-en>It writes the WhatsApp reply from your prices, and you press Send.</span></dd></div>
+    <div><dt><span data-ar>الدفاتر</span><span data-en>Your books</span></dt><dd><span data-ar>دخل ومصروف وتقرير شهري، وديون وشيكات وأقساط، ومواعيد، ومخزون، ورواتب الموظفين.</span><span data-en>Income, expenses and a monthly report, debts, cheques and instalments, appointments, stock, and staff wages.</span></dd></div>
+    <div><dt><span data-ar>إعلانات وصور وفيديو</span><span data-en>Posters, photos and videos</span></dt><dd><span data-ar>قدر ما تريد، وبشعارك أنت. لا نضع اسمنا عليها.</span><span data-en>As many as you like, with your own logo. We do not put our name on them.</span></dd></div>
+    <div><dt><span data-ar>الملفات والجهاز</span><span data-en>Files and the PC</span></dt><dd><span data-ar>يقرأ ملفات وورد وإكسل وPDF وينشئها، ويفتح البرامج والمواقع، وينفّذ المهام المحفوظة في موعدها.</span><span data-en>It reads and makes Word, Excel and PDF files, opens programs and websites, and runs saved tasks at their time.</span></dd></div>
+    <div><dt><span data-ar>أكثر من جهاز</span><span data-en>Several PCs</span></dt><dd><span data-ar>ثبّته على كل أجهزتك. وتستطيع أن تتشارك الدفاتر نفسها عبر شبكتك.</span><span data-en>Install it on all your PCs. They can share the same books over your own network.</span></dd></div>
+    <div><dt><span data-ar>الذكاء عبر الإنترنت</span><span data-en>Online AI</span></dt><dd><span data-ar>مطفأ من البداية. إذا أردته، تضع مفتاحك الخاص من خدمة مثل جوجل. بعض هذه الخدمات مجاني وبعضها يحاسبك هو.</span><span data-en>Off from the start. If you want it, you add your own key from a service such as Google. Some of these services are free, and some charge you themselves.</span></dd></div>
+  </dl>
 </div></section>
 
 <section class="faq"><div class="w">
   <h2><span data-ar>أسئلة يسألها الناس</span><span data-en>What people ask</span></h2>
   <div>
     <details open><summary><span><span data-ar>ما الذي لا يعمله نشمي؟</span><span data-en>What can Nashmi not do?</span></span></summary><p><span data-ar>لا يغيّر وجوه الناس أو أجسامهم في الصور، ولا يخترع فيديوهات، بل يركّبها من صورك أنت، أو من صور ومقاطع مجانية يجدها بنفسه. وليس بديلاً عن المحاسب، ويحتاج كمبيوتر ويندوز، لا جهاز ماك. وقد يخطئ، فراجع الأسعار والتواريخ قبل النشر.</span><span data-en>It does not change faces or bodies in photos, it does not make up videos but builds them from your photos or from free photos and clips it finds, it does not replace an accountant, and it needs a Windows PC, not a Mac. It can be wrong, so check prices and dates before you post.</span></p></details>
-    <details><summary><span><span data-ar>هل يقرأ أحد محادثاتي؟</span><span data-en>Can anybody read my chats?</span></span></summary><p><span data-ar>الذكاء يعمل داخل جهازك، والمحادثات محفوظة عليه. عندما تطلب بحثاً في الإنترنت، أو تسأل عن شيء من اليوم مثل الطقس أو الأسعار أو الأخبار، أو تطلب صوراً ومقاطع مجانية لفيديو، تخرج كلمات البحث فقط، وعناوين الصفحات التي يفتحها. وإذا شغّلت بنفسك «الذكاء عبر الإنترنت» بمفاتيحك الخاصة (ضمن برو)، تذهب محادثتك إلى الخدمة التي اخترتها. وهو مطفأ من البداية. ومرة في اليوم يسأل نشمي أيضاً عن طقس مدينتك وعن نسخة جديدة.</span><span data-en>The AI runs inside your PC, and the chats are kept there. When you ask for a web search, or about something of today such as the weather, prices or news, or ask for free photos and clips for a video, only the search words and the addresses of the pages it opens go out. If you switch on Online AI yourself, with your own keys (part of Pro), your chat goes to the service you chose. It is off from the start. Once a day Nashmi also asks for the weather of your city and for a new version of Nashmi.</span></p></details>
+    <details><summary><span><span data-ar>هل يقرأ أحد محادثاتي؟</span><span data-en>Can anybody read my chats?</span></span></summary><p><span data-ar>الذكاء يعمل داخل جهازك، والمحادثات محفوظة عليه. عندما تطلب بحثاً في الإنترنت، أو تسأل عن شيء من اليوم مثل الطقس أو الأسعار أو الأخبار، أو تطلب صوراً ومقاطع مجانية لفيديو، تخرج كلمات البحث فقط، وعناوين الصفحات التي يفتحها. وإذا شغّلت بنفسك «الذكاء عبر الإنترنت» بمفاتيحك الخاصة، تذهب محادثتك إلى الخدمة التي اخترتها. وهو مطفأ من البداية. ومرة في اليوم يسأل نشمي أيضاً عن طقس مدينتك وعن نسخة جديدة.</span><span data-en>The AI runs inside your PC, and the chats are kept there. When you ask for a web search, or about something of today such as the weather, prices or news, or ask for free photos and clips for a video, only the search words and the addresses of the pages it opens go out. If you switch on Online AI yourself, with your own keys, your chat goes to the service you chose. It is off from the start. Once a day Nashmi also asks for the weather of your city and for a new version of Nashmi.</span></p></details>
     <details><summary><span><span data-ar>لماذا يحذّرني ويندوز عند فتح الملف؟</span><span data-en>Why does Windows warn me about the file?</span></span></summary><p><span data-ar>لأن البرنامج جديد ولا يحمل بعد شهادة ناشر. حمّله من هذه الصفحة فقط، ثم اضغط «معلومات إضافية» وبعدها «تشغيل على أي حال».</span><span data-en>Because the program is new and does not have a publisher's certificate yet. Download it only from this page, then press “More info” and “Run anyway”.</span></p></details>
     <details><summary><span><span data-ar>كيف تصلني النسخ الجديدة؟</span><span data-en>How do I get new versions?</span></span></summary><p><span data-ar>ينزّلها نشمي وحده، ويسألك قبل التحديث.</span><span data-en>Nashmi downloads them by itself and asks you before it updates.</span></p></details>
     <details><summary><span><span data-ar>كيف أحذفه إذا لم يعجبني؟</span><span data-en>How do I remove it if I don't like it?</span></span></summary><p><span data-ar>من إعدادات ويندوز، التطبيقات، مثل أي برنامج آخر.</span><span data-en>In Windows Settings under Apps, like any other program.</span></p></details>

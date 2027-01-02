@@ -12,8 +12,8 @@ const AI = {
     en: ['Vega 3', 'For daily writing, translation, files and posters.', '5.2 GB'],
   },
   strong: {
-    ar: ['أوريون 3', 'معرفته أوسع بكثير وعربيته أفضل.', '12.6 غيغابايت'],
-    en: ['Orion 3', 'Knows much more and writes better Arabic.', '12.6 GB'],
+    ar: ['أوريون 4', 'معرفته أوسع بكثير وعربيته أفضل.', '6.9 غيغابايت'],
+    en: ['Orion 4', 'Knows much more and writes better Arabic.', '6.9 GB'],
   },
   max: { ar: ['زينيث 3', 'الأقوى من كل النسخ.', '15.4 غيغابايت'], en: ['Zenith 3', 'The strongest of them all.', '15.4 GB'] },
 };
